@@ -22,7 +22,10 @@
 
 ## Verified technical checks
 
-The latest verification is recorded in GitHub Actions. The automated workflow checks required HTML pages, local links, the founder photo asset, key homepage sections and sitemap entries. It does not replace manual review on mobile devices or independent browser testing.
+The automated GitHub Actions workflow checks all required HTML pages, local links, the founder photo asset, key homepage sections, sitemap entries, ten research-source records and all five protocol domains. It does not replace manual review on mobile devices or independent browser testing.
+
+- [GitHub Actions — latest workflow runs](https://github.com/CicanGeorgeAlin/cican-baby-protocol/actions)
+- The current required-page suite contains 13 HTML pages.
 
 - [GitHub Actions — latest workflow runs](https://github.com/CicanGeorgeAlin/cican-baby-protocol/actions)
 - [Research library](research-library.html)
