@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0.0",
+  "project": "CICAN Baby Protocol",
+  "policy": {
+    "purpose": "Traceable editorial and project changes. This register is a project-maintained log, not a tamper-proof or legally certified audit system.",
+    "append_only_intent": "Do not silently rewrite past entries. Correct mistakes by adding a dated correction entry that identifies the event being corrected.",
+    "release_rule": "Every published change should identify its version, date, scope, summary, review status and supporting records where applicable.",
+    "incident_privacy": "Do not place names, contact details, addresses, photographs, medical information, child-identifying information, allegations or other personal data in this public log. Use a restricted, appropriate safeguarding or data-protection process for real incidents.",
+    "urgent_safety": "If a child may be at immediate risk, follow the applicable emergency and statutory safeguarding procedures; this public project log is not a reporting channel."
+  },
+  "events": [
+    {
+      "event_id": "CICAN-LOG-2026-001",
+      "date": "2026-12-02",
+      "type": "release",
+      "version": "1.2.0",
+      "scope": "Research library",
+      "summary": "Expanded documented research library to 18 source records, including Irish inclusion, child-protection, curriculum and STEM policy sources.",
+      "evidence": [
+        "R-014",
+        "R-015",
+        "R-016",
+        "R-017",
+        "R-018"
+      ],
+      "change_class": "research update",
+      "review_status": "editorial record; not external validation"
+    },
+    {
+      "event_id": "CICAN-LOG-2026-002",
+      "date": "2026-12-02",
+      "type": "release",
+      "version": "1.2.0",
+      "scope": "Activity register",
+      "summary": "Expanded the structured activity register to 16 draft activities and added topic metadata, activity anchors and a JSON Schema.",
+      "evidence": [],
+      "change_class": "content and data structure",
+      "review_status": "all activities remain drafts"
+    },
+    {
+      "event_id": "CICAN-LOG-2026-003",
+      "date": "2026-12-02",
+      "type": "release",
+      "version": "1.3.0",
+      "scope": "Learning Pathway",
+      "summary": "Added searchable activity pathway with age-navigation and topic filters; explicitly not a milestone sequence, assessment or validated curriculum.",
+      "evidence": [],
+      "change_class": "user interface",
+      "review_status": "navigation only"
+    },
+    {
+      "event_id": "CICAN-LOG-2026-004",
+      "date": "2026-12-02",
+      "type": "release",
+      "version": "1.4.0",
+      "scope": "Evidence Explorer",
+      "summary": "Added a structured source register and searchable Evidence Explorer with jurisdiction, source type, direct support, CICAN use, limitations and source-to-activity links.",
+      "evidence": [],
+      "change_class": "research traceability",
+      "review_status": "source summaries require ongoing verification"
+    },
+    {
+      "event_id": "CICAN-LOG-2026-005",
+      "date": "2026-12-02",
+      "type": "quality-correction",
+      "version": "1.4.1",
+      "scope": "Source register",
+      "summary": "Added explicit empty activity_refs arrays to sources not currently cited by an activity, ensuring the structured record is consistent and uncited records remain visible.",
+      "evidence": [
+        "R-008",
+        "R-010",
+        "R-016"
+      ],
+      "change_class": "data integrity correction",
+      "review_status": "correction recorded; automated validation recheck pending"
+    },
+    {
+      "event_id": "CICAN-LOG-2026-006",
+      "date": "2026-12-02",
+      "type": "release",
+      "version": "1.5.0",
+      "scope": "Activity Review System",
+      "summary": "Added a ten-criterion review framework and review register for all 16 activities, with explicit draft status and publication gates.",
+      "evidence": [],
+      "change_class": "governance and quality controls",
+      "review_status": "all 16 records not_reviewed; no approval implied"
+    }
+  ],
+  "incident_template": {
+    "incident_id": "",
+    "date_recorded": "",
+    "date_of_event": "",
+    "category": "safety|safeguarding|privacy|content_error|copyright|technical|other",
+    "public_summary": "Use a non-identifying summary only. Do not include personal or child-identifying details.",
+    "immediate_publication_action": "",
+    "affected_activity_ids": [],
+    "affected_versions": [],
+    "evidence_or_internal_reference": "Use a non-identifying reference to a separately controlled record, if one exists.",
+    "responsible_role": "",
+    "review_status": "open|under_review|action_required|closed",
+    "actions_taken": [],
+    "follow_up_due": "",
+    "closure_note": "Do not publish sensitive details. A public entry should be added only after privacy and safeguarding review."
+  }
+}
