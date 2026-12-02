@@ -33,7 +33,7 @@ class PageParser(HTMLParser):
 required_pages = [
     "index.html", "copyright.html", "privacy.html", "terms.html",
     "safeguarding.html", "disclaimer.html", "evidence-standard.html",
-    "legal-register.html", "activity-guide.html", "project-status.html", "404.html",
+    "legal-register.html", "activity-guide.html", "project-status.html", "research-library.html", "protocol-spec.html", "404.html",
 ]
 for name in required_pages:
     path = ROOT / name
@@ -83,6 +83,10 @@ try:
         errors.append("Sitemap is missing the activity guide")
     if not any(url.endswith("/project-status.html") for url in locs):
         errors.append("Sitemap is missing the project status page")
+    if not any(url.endswith("/research-library.html") for url in locs):
+        errors.append("Sitemap is missing the research library")
+    if not any(url.endswith("/protocol-spec.html") for url in locs):
+        errors.append("Sitemap is missing the protocol specification")
 except Exception as exc:
     errors.append(f"Sitemap XML invalid: {exc}")
 
