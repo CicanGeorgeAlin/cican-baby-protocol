@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0.0",
+  "project": "CICAN Baby Protocol",
+  "status": "Illustrative activity records; not a validated programme",
+  "reviewed": "2026-12-02",
+  "records": [
+    {
+      "id": "CICAN-ACT-001",
+      "title": "Responsive face-to-face interaction",
+      "age_navigation": "0–12 months",
+      "classification": "CICAN project proposal informed by established guidance",
+      "purpose": "Offer a calm opportunity for shared attention and responsive interaction.",
+      "materials": [
+        "No materials required"
+      ],
+      "adult_supervision": "A familiar caregiver stays close and responds to the baby's cues.",
+      "steps": [
+        "Choose a calm moment when the baby is awake and comfortable.",
+        "Position yourself so the baby can see and hear you comfortably.",
+        "Speak or make gentle sounds, then pause to allow the baby to respond in their own way.",
+        "Follow the baby's interest; stop or change the interaction if the baby turns away, becomes distressed or seems tired."
+      ],
+      "hazards": [
+        "Avoid loud sounds, sudden movements and overstimulation."
+      ],
+      "controls": [
+        "Keep the interaction gentle and child-led."
+      ],
+      "adaptations": [
+        "Adapt positioning and communication to the baby's sensory, motor and access needs with caregiver or professional guidance."
+      ],
+      "stop_conditions": [
+        "Baby shows distress, fatigue, discomfort or disengagement."
+      ],
+      "evidence_refs": [
+        "R-002",
+        "R-003",
+        "R-005"
+      ],
+      "review_status": "Draft; external professional review not completed"
+    },
+    {
+      "id": "CICAN-ACT-002",
+      "title": "Supervised awake tummy-time interaction",
+      "age_navigation": "0–12 months",
+      "classification": "Established guidance plus CICAN activity presentation",
+      "purpose": "Provide an opportunity for supervised prone floor play while the baby is awake, consistent with applicable HSE and WHO guidance.",
+      "materials": [
+        "Firm, flat floor mat"
+      ],
+      "adult_supervision": "Direct, continuous adult supervision; caregiver remains with the baby throughout.",
+      "steps": [
+        "Choose a time when the baby is awake and settled.",
+        "Place the baby on their tummy on a firm, flat surface while awake.",
+        "Stay with the baby, interact gently and follow their tolerance.",
+        "Stop if the baby becomes distressed or uncomfortable.",
+        "For sleep, always follow current safe-sleep advice; tummy time is awake play only."
+      ],
+      "hazards": [
+        "Unsafe sleep positioning if awake-play guidance is confused with sleep advice.",
+        "Soft surfaces or loose items near the baby's face."
+      ],
+      "controls": [
+        "Never leave the baby unattended.",
+        "Use a firm, flat surface and keep the baby's face clear.",
+        "Follow current HSE advice and seek individual healthcare guidance where needed."
+      ],
+      "adaptations": [
+        "For babies with medical or developmental needs, ask the relevant healthcare professional about appropriate positioning."
+      ],
+      "stop_conditions": [
+        "Distress, breathing difficulty, unusual discomfort or caregiver concern; seek appropriate healthcare advice where needed."
+      ],
+      "evidence_refs": [
+        "R-004",
+        "R-007"
+      ],
+      "review_status": "Draft; confirm current HSE source wording before each major release"
+    },
+    {
+      "id": "CICAN-ACT-003",
+      "title": "Shared picture-book looking",
+      "age_navigation": "0–3 years",
+      "classification": "CICAN project proposal informed by responsive-care guidance",
+      "purpose": "Offer a relaxed opportunity for shared attention, communication and enjoyment of books.",
+      "materials": [
+        "Sturdy, age-appropriate picture book"
+      ],
+      "adult_supervision": "Caregiver participates and keeps the book and any detachable parts within safe control.",
+      "steps": [
+        "Choose a sturdy book appropriate to the child's age.",
+        "Look at one or two pictures together.",
+        "Name or describe something the child notices, then pause.",
+        "Follow the child's interest rather than requiring them to finish the book."
+      ],
+      "hazards": [
+        "Small detachable parts or damaged books may create choking hazards for young children."
+      ],
+      "controls": [
+        "Use intact, age-appropriate books without loose small parts.",
+        "Keep damaged books out of reach."
+      ],
+      "adaptations": [
+        "Use tactile, large-print, high-contrast, audio or home-language books where useful and available."
+      ],
+      "stop_conditions": [
+        "Child loses interest, becomes upset or needs a break."
+      ],
+      "evidence_refs": [
+        "R-002",
+        "R-003",
+        "R-009"
+      ],
+      "review_status": "Draft; CICAN proposal, not a validated intervention"
+    },
+    {
+      "id": "CICAN-ACT-004",
+      "title": "Large-block stacking and building",
+      "age_navigation": "1–6 years",
+      "classification": "CICAN project proposal",
+      "purpose": "Offer open-ended construction play and opportunities for shared problem-solving.",
+      "materials": [
+        "Large, intact blocks designed for the child's age"
+      ],
+      "adult_supervision": "Adult supervision appropriate to the child's age, abilities and materials.",
+      "steps": [
+        "Check the blocks are intact and suitable for the child's age.",
+        "Offer a small number of blocks on a clear floor space.",
+        "Allow the child to choose whether and what to build.",
+        "If invited, build alongside the child and talk about their ideas.",
+        "Let the child decide when the activity is finished."
+      ],
+      "hazards": [
+        "Choking from small blocks or broken parts.",
+        "Injury from throwing blocks or unstable tall structures."
+      ],
+      "controls": [
+        "Use only large age-appropriate blocks; keep small parts away from children who may mouth objects.",
+        "Discourage throwing and keep structures low and stable.",
+        "Inspect equipment before use."
+      ],
+      "adaptations": [
+        "Offer lightweight blocks, stable bases, seated play or partner building according to access needs."
+      ],
+      "stop_conditions": [
+        "Unsafe throwing, damaged materials, distress or loss of interest."
+      ],
+      "evidence_refs": [
+        "R-003",
+        "R-009"
+      ],
+      "review_status": "Draft; project idea, not evidence of a guaranteed developmental outcome"
+    },
+    {
+      "id": "CICAN-ACT-005",
+      "title": "Child-led drawing and mark-making",
+      "age_navigation": "3–6 years",
+      "classification": "CICAN project proposal in Irish early-years context",
+      "purpose": "Offer an opportunity for creative expression and communication through marks and pictures.",
+      "materials": [
+        "Large paper",
+        "Age-appropriate non-toxic crayons or colouring materials"
+      ],
+      "adult_supervision": "Adult supervision appropriate to the child's age; materials are used as intended.",
+      "steps": [
+        "Prepare a clear, well-lit surface.",
+        "Offer age-appropriate drawing materials.",
+        "Invite the child to draw anything they choose; participation is optional.",
+        "Ask open, non-testing questions only if the child wants to talk about the picture.",
+        "Display or store the work only with appropriate permission."
+      ],
+      "hazards": [
+        "Mouthing materials, broken pieces or inappropriate art supplies."
+      ],
+      "controls": [
+        "Use age-rated, labelled materials from reputable sources.",
+        "Keep materials out of mouths and inspect for damage.",
+        "Follow product safety instructions."
+      ],
+      "adaptations": [
+        "Offer thick-grip tools, larger paper, stabilised surfaces or alternative communication methods."
+      ],
+      "stop_conditions": [
+        "Child becomes frustrated, tired or wishes to stop."
+      ],
+      "evidence_refs": [
+        "R-009"
+      ],
+      "review_status": "Draft; project proposal; no efficacy claim"
+    },
+    {
+      "id": "CICAN-ACT-006",
+      "title": "Cardboard design challenge",
+      "age_navigation": "6–12 years",
+      "classification": "CICAN project proposal",
+      "purpose": "Offer an opportunity to plan and make a simple model using low-risk materials.",
+      "materials": [
+        "Clean cardboard",
+        "Paper",
+        "Child-safe adhesive suitable for the age",
+        "Blunt child-safe scissors only where age-appropriate and supervised"
+      ],
+      "adult_supervision": "Adult checks materials and directly supervises any cutting or tool use appropriate to the child's age.",
+      "steps": [
+        "Agree a simple design idea, such as a bridge for a toy.",
+        "Sketch a plan before building.",
+        "Use clean cardboard and age-appropriate materials.",
+        "Test the model gently and discuss what could be changed.",
+        "Tidy away scraps and materials when finished."
+      ],
+      "hazards": [
+        "Cuts from unsuitable tools or sharp cardboard edges.",
+        "Choking or ingestion of small pieces.",
+        "Adhesive misuse."
+      ],
+      "controls": [
+        "Do not use craft knives, blades, hot glue, electrical tools or hazardous substances.",
+        "Adults prepare difficult cuts; supervise scissors and adhesive use.",
+        "Keep small scraps away from younger children."
+      ],
+      "adaptations": [
+        "Offer pre-cut pieces, templates, larger components or collaborative roles."
+      ],
+      "stop_conditions": [
+        "Materials become damaged or sharp, the child becomes distressed, or supervision is unavailable."
+      ],
+      "evidence_refs": [
+        "R-009"
+      ],
+      "review_status": "Draft; project proposal; safety review required before public workshop use"
+    },
+    {
+      "id": "CICAN-ACT-007",
+      "title": "Guided observation walk",
+      "age_navigation": "6–15 years",
+      "classification": "CICAN project proposal",
+      "purpose": "Offer an opportunity to notice, describe and record features of the local environment.",
+      "materials": [
+        "Notebook or drawing paper",
+        "Pencil"
+      ],
+      "adult_supervision": "For children, an adult plans the route and provides supervision appropriate to age, location and individual needs.",
+      "steps": [
+        "Choose a familiar, accessible route away from traffic hazards.",
+        "Agree boundaries and a meeting point before starting.",
+        "Invite the child to notice shapes, colours, plants, buildings or patterns.",
+        "Record observations with words or drawings, without collecting private information about strangers.",
+        "Return together and discuss what was noticed."
+      ],
+      "hazards": [
+        "Traffic, uneven ground, weather, getting separated and privacy concerns."
+      ],
+      "controls": [
+        "Use a safe route and appropriate adult supervision.",
+        "Follow road-safety rules and weather precautions.",
+        "Do not photograph or identify strangers or private property details without a lawful basis and appropriate permission."
+      ],
+      "adaptations": [
+        "Choose step-free routes, shorter distances, rest points or non-walking alternatives such as window-based observation."
+      ],
+      "stop_conditions": [
+        "Unsafe conditions, separation, fatigue, distress or weather concerns."
+      ],
+      "evidence_refs": [
+        "R-009"
+      ],
+      "review_status": "Draft; project proposal; route-specific risk assessment required"
+    },
+    {
+      "id": "CICAN-ACT-008",
+      "title": "Source-checking mini investigation",
+      "age_navigation": "12–18+ years",
+      "classification": "CICAN project proposal",
+      "purpose": "Offer an opportunity to practise distinguishing a primary source, a summary and an unsupported claim.",
+      "materials": [
+        "A topic chosen by the young person",
+        "Access to age-appropriate library or online sources with suitable supervision and safety settings"
+      ],
+      "adult_supervision": "Support appropriate to age, online safety, topic sensitivity and the young person's circumstances.",
+      "steps": [
+        "Choose a low-risk question the young person is curious about.",
+        "Find an original source and one secondary explanation.",
+        "Record who produced each source, when, and what evidence it provides.",
+        "Compare what each source actually says with the claim being checked.",
+        "Write down what remains uncertain."
+      ],
+      "hazards": [
+        "Exposure to unsuitable content, misinformation or collection of personal information."
+      ],
+      "controls": [
+        "Use age-appropriate sources and safe browsing arrangements.",
+        "Do not share personal or sensitive information.",
+        "Avoid medical, legal or high-risk topics as self-directed advice exercises."
+      ],
+      "adaptations": [
+        "Offer printed sources, audio materials, supported reading or collaborative work."
+      ],
+      "stop_conditions": [
+        "Distress, exposure to unsuitable content or concern about privacy or safety."
+      ],
+      "evidence_refs": [
+        "R-001",
+        "R-006"
+      ],
+      "review_status": "Draft; project proposal; not a validated educational intervention"
+    }
+  ]
+}
