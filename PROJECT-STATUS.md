@@ -79,3 +79,11 @@ No child-facing service, enrolment, payment or collection of children's personal
 - Published `learning-pathway.html` with search, age-navigation and topic filters.
 - Explicitly labels the pathway as optional browsing, not a developmental sequence, milestone chart, assessment or validated curriculum.
 - Added activity record anchors, homepage navigation, sitemap entry and automated smoke checks.
+
+
+## Evidence Explorer update — 2 December 2026
+
+- Converted all 18 documented research records into `data/source-register.json`, preserving each record's organisation, source type, jurisdiction label, source URLs, direct support, CICAN use, limitations and evidence label.
+- Added `schemas/source-register.schema.json` and a searchable Evidence Explorer with jurisdiction and source-type filters.
+- Added homepage navigation, sitemap entry and automated checks for source count, duplicate IDs, required fields, HTTPS links and activity-to-source references.
+- The explorer distinguishes what a source directly supports from how CICAN proposes to use it; inclusion in the register does not imply endorsement.
