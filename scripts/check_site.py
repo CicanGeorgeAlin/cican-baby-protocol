@@ -34,7 +34,7 @@ class PageParser(HTMLParser):
 required_pages = [
     "index.html", "copyright.html", "privacy.html", "terms.html",
     "safeguarding.html", "disclaimer.html", "evidence-standard.html",
-    "legal-register.html", "activity-guide.html", "activity-register.html", "learning-pathway.html", "evidence-explorer.html", "activity-review.html", "project-status.html", "research-library.html", "protocol-spec.html", "404.html",
+    "legal-register.html", "activity-guide.html", "activity-register.html", "learning-pathway.html", "evidence-explorer.html", "activity-review.html", "change-log.html", "project-status.html", "research-library.html", "protocol-spec.html", "404.html",
 ]
 for name in required_pages:
     path = ROOT / name
@@ -69,7 +69,7 @@ else:
     except Exception as exc:
         errors.append(f"Founder photo base64 is invalid: {exc}")
 
-for asset in ("favicon.svg", "robots.txt", "sitemap.xml", ".nojekyll", "schemas/activity-register.schema.json", "schemas/source-register.schema.json", "data/source-register.json", "schemas/activity-review-register.schema.json", "data/activity-review-register.json"):
+for asset in ("favicon.svg", "robots.txt", "sitemap.xml", ".nojekyll", "schemas/activity-register.schema.json", "schemas/source-register.schema.json", "data/source-register.json", "schemas/activity-review-register.schema.json", "data/activity-review-register.json", "schemas/project-change-log.schema.json", "data/project-change-log.json"):
     if not (ROOT / asset).exists():
         errors.append(f"Missing site asset: {asset}")
 
@@ -177,6 +177,22 @@ for review in review_records:
 if review_schema.get("$schema") != "https://json-schema.org/draft/2020-12/schema":
     errors.append("Activity review schema must declare JSON Schema 2020-12")
 
+change_log = json.loads((ROOT / "data" / "project-change-log.json").read_text(encoding="utf-8"))
+change_schema = json.loads((ROOT / "schemas" / "project-change-log.schema.json").read_text(encoding="utf-8"))
+event_ids = [event.get("event_id") for event in change_log.get("events", [])]
+if len(event_ids) != len(set(event_ids)):
+    errors.append("Change log contains duplicate event IDs")
+if change_log.get("project") != "CICAN Baby Protocol":
+    errors.append("Change log project identity is invalid")
+for event in change_log.get("events", []):
+    if not event.get("event_id") or not event.get("date") or not event.get("version") or not event.get("summary"):
+        errors.append("Change log event is missing required traceability fields")
+    for source_id in event.get("evidence", []):
+        if source_id not in set(source_ids):
+            errors.append(f"Change log event {event.get('event_id')} references unknown source {source_id}")
+if change_schema.get("$schema") != "https://json-schema.org/draft/2020-12/schema":
+    errors.append("Change log schema must declare JSON Schema 2020-12")
+
 spec = (ROOT / "PROTOCOL-SPEC.md").read_text(encoding="utf-8")
 for domain in ("Good health", "Adequate nutrition", "Safety and security", "Responsive caregiving", "Opportunities for early learning"):
     if domain not in spec:
@@ -208,6 +224,11 @@ review_page = (ROOT / "activity-review.html").read_text(encoding="utf-8")
 for marker in ('id="search"', 'id="status"', 'data/activity-review-register.json', 'Publication gate:', 'All 16 activities remain drafts'):
     if marker not in review_page:
         errors.append(f"Activity Review page missing required marker: {marker}")
+
+change_page = (ROOT / "change-log.html").read_text(encoding="utf-8")
+for marker in ('id="search"', 'id="type"', 'data/project-change-log.json', 'Never publish:', 'not a tamper-proof'):
+    if marker not in change_page:
+        errors.append(f"Change Log page missing required marker: {marker}")
 
 if errors:
     print("CICAN site checks FAILED:")
