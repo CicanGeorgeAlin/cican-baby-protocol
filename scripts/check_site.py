@@ -90,6 +90,15 @@ try:
 except Exception as exc:
     errors.append(f"Sitemap XML invalid: {exc}")
 
+research = (ROOT / "RESEARCH-LIBRARY.md").read_text(encoding="utf-8")
+for record in ("R-001", "R-002", "R-003", "R-004", "R-005", "R-006", "R-007", "R-008", "R-009", "R-010"):
+    if record not in research:
+        errors.append(f"Research library missing source record {record}")
+spec = (ROOT / "PROTOCOL-SPEC.md").read_text(encoding="utf-8")
+for domain in ("Good health", "Adequate nutrition", "Safety and security", "Responsive caregiving", "Opportunities for early learning"):
+    if domain not in spec:
+        errors.append(f"Protocol specification missing domain: {domain}")
+
 index = (ROOT / "index.html").read_text(encoding="utf-8")
 for marker in ('id="beginning"', 'id="activities"', 'id="stages"', 'id="safety"', 'id="sources"', 'id="legal"', 'Skip to content', '© 2026 CICAN GEORGE ALIN'):
     if marker not in index:
