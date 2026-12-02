@@ -48,7 +48,7 @@ for name in required_pages:
         errors.append(f"{name}: missing main element")
     for link in parser.links:
         if link.startswith(("https://", "http://", "mailto:", "tel:", "#", "data:")):
-            if link.startswith("#") and name == "index.html" and link[1:] not in parser.ids:
+            if link.startswith("#") and link != "#" and name == "index.html" and link[1:] not in parser.ids:
                 errors.append(f"{name}: missing anchor {link}")
             continue
         target = link.split("#", 1)[0].split("?", 1)[0]
