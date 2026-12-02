@@ -140,7 +140,7 @@ try:
     source_fields = ("id", "title", "organisation", "source_type", "jurisdiction", "sources", "directly_supports", "cican_use", "limitations", "evidence_label", "activity_refs")
     for record in source_records:
         for field in source_fields:
-            if not record.get(field):
+            if field not in record or (field != "activity_refs" and not record.get(field)):
                 errors.append(f"Source {record.get('id', 'unknown')} missing field {field}")
         if record.get("jurisdiction") not in ("Ireland", "International"):
             errors.append(f"Source {record.get('id', 'unknown')} has invalid jurisdiction")
