@@ -26,3 +26,25 @@ A static, mobile-first GitHub Pages site. No external JavaScript libraries or tr
 
 ## Important notice
 This repository is an independent educational research project, not a validated clinical programme and not medical, psychological, legal or professional training advice. It must be reviewed by qualified child-development professionals and an Irish legal adviser before being presented as a formal programme. A disclaimer cannot guarantee immunity from liability.
+
+
+## Governance and policy documents
+
+The website publishes dedicated policy pages and keeps the source documents in this repository:
+
+- [Copyright and permissions](copyright.html) · [Source Markdown](COPYRIGHT.md)
+- [Privacy notice](privacy.html) · [Source Markdown](PRIVACY.md)
+- [Website terms](terms.html) · [Source Markdown](TERMS.md)
+- [Child welfare and safeguarding framework](safeguarding.html) · [Source Markdown](SAFEGUARDING.md)
+- [Educational disclaimer](disclaimer.html) · [Source Markdown](DISCLAIMER.md)
+- [Evidence and editorial standard](evidence-standard.html) · [Source Markdown](EVIDENCE-STANDARD.md)
+
+## Important pre-launch/legal review items
+
+1. Confirm and retain the photographer/rightsholder permission or licence for the founder childhood photograph. Being depicted in a photograph does not by itself establish copyright ownership.
+2. Establish a private project contact route before collecting visitor data or accepting sensitive rights/privacy requests. Public GitHub issues must not be used for confidential information.
+3. Reassess GDPR transparency and lawful bases before adding analytics, forms, accounts, mailing lists, embedded services or child-related data.
+4. Obtain an Irish solicitor's review and qualified child-development/safeguarding review before offering activities, classes, services or presenting the framework as validated.
+5. If the project begins providing services to children, assess the Children First Act 2015 and any applicable safeguarding, risk-assessment, statement, mandated-person, vetting, insurance and operational obligations before starting.
+
+The policies describe the current static research website; they are not a legal compliance certificate and do not replace advice based on the project's actual operations.
