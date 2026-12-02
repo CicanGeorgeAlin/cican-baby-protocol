@@ -71,3 +71,11 @@ No child-facing service, enrolment, payment or collection of children's personal
 - Activity records link to source IDs where the source provides relevant context; these links do not imply endorsement or activity validation.
 - Added `schemas/activity-register.schema.json` (JSON Schema 2020-12) and expanded automated checks for schema validity, unique activity IDs, required fields, array types and known evidence references.
 - The 16 activity records remain illustrative CICAN proposals or adaptations. No clinical, developmental or educational outcome is guaranteed.
+
+
+## Learning pathway update — 2 December 2026
+
+- Added topic tags to all 16 activity records and updated the JSON Schema to require them.
+- Published `learning-pathway.html` with search, age-navigation and topic filters.
+- Explicitly labels the pathway as optional browsing, not a developmental sequence, milestone chart, assessment or validated curriculum.
+- Added activity record anchors, homepage navigation, sitemap entry and automated smoke checks.
