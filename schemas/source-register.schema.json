@@ -34,7 +34,8 @@
           "directly_supports",
           "cican_use",
           "limitations",
-          "evidence_label"
+          "evidence_label",
+          "activity_refs"
         ],
         "properties": {
           "id": {
@@ -85,6 +86,14 @@
           "evidence_label": {
             "type": "string",
             "minLength": 1
+          },
+          "activity_refs": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^CICAN-ACT-[0-9]{3}$"
+            }
           }
         },
         "additionalProperties": false
