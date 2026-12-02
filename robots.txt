@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cicangeorgealin.github.io/cican-baby-protocol/sitemap.xml
