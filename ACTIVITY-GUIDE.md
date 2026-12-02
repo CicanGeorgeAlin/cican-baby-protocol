@@ -67,7 +67,7 @@ Sources:
 - Build a simple structure with large blocks, then talk about what made it stable.
 - Invite the child to help with small, safe everyday tasks, without sharp tools, hot surfaces or hazardous substances.
 
-These are project suggestions, not developmental requirements. For public-health guidance on activity, use the HSE and WHO references above and check current age-specific recommendations.
+These are project suggestions, not developmental requirements. For Irish early-years context from birth to six, consult the 2024 [Aistear: The Early Childhood Curriculum Framework](https://curriculumonline.ie/early-childhood/aistear-2024/) and its [Guidance for Good Practice](https://www.curriculumonline.ie/getmedia/f2932ad8-326d-4cb7-9d6c-09bc138f9a8a/Aistear-G-ENG.pdf). Aistear is an Irish curriculum framework; this activity list is not an Aistear curriculum or an approved implementation. For public-health guidance on activity, use the HSE and WHO references above and check current age-specific recommendations.
 
 ## 6–12 years: practical curiosity and cooperation
 
@@ -91,7 +91,7 @@ No real firearms, ammunition, weapon components, weapon assembly or weapon train
 - Independent learning plans developed with the young person, not imposed on them.
 - Physical activity chosen by the young person, with qualified instruction where specialist coaching is involved.
 
-Any higher-risk workshop, laboratory, sport or martial arts activity requires a separate risk assessment, competent supervision and compliance with applicable law and professional standards.
+Any higher-risk workshop, laboratory, sport or martial arts activity requires a separate risk assessment, competent supervision and compliance with applicable law and professional standards. For organised sport in Ireland, consult [Sport Ireland's safeguarding guidance](https://www.sportireland.ie/ethics/safeguarding-sport), the relevant National Governing Body and the current sport-specific rules. These sources do not certify CICAN or establish that a particular martial art is suitable at a particular age.
 
 ## Universal safety checklist
 
