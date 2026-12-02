@@ -87,3 +87,5 @@ No child-facing service, enrolment, payment or collection of children's personal
 - Added `schemas/source-register.schema.json` and a searchable Evidence Explorer with jurisdiction and source-type filters.
 - Added homepage navigation, sitemap entry and automated checks for source count, duplicate IDs, required fields, HTTPS links and activity-to-source references.
 - The explorer distinguishes what a source directly supports from how CICAN proposes to use it; inclusion in the register does not imply endorsement.
+
+- Evidence Explorer now shows the activity records that cite each source; sources not currently used by activities are explicitly identified.
