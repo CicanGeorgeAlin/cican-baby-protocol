@@ -34,7 +34,7 @@ class PageParser(HTMLParser):
 required_pages = [
     "index.html", "copyright.html", "privacy.html", "terms.html",
     "safeguarding.html", "disclaimer.html", "evidence-standard.html",
-    "legal-register.html", "activity-guide.html", "activity-register.html", "project-status.html", "research-library.html", "protocol-spec.html", "404.html",
+    "legal-register.html", "activity-guide.html", "activity-register.html", "learning-pathway.html", "project-status.html", "research-library.html", "protocol-spec.html", "404.html",
 ]
 for name in required_pages:
     path = ROOT / name
@@ -143,6 +143,13 @@ activity_page = (ROOT / "activity-register.html").read_text(encoding="utf-8")
 for marker in ('id="search"', 'id="age"', 'id="count"', 'data-search=', 'research-library.html#R-013'):
     if marker not in activity_page:
         errors.append(f"Activity register missing interactive/filter marker: {marker}")
+
+pathway_page = (ROOT / "learning-pathway.html").read_text(encoding="utf-8")
+for marker in ('id="search"', 'id="age"', 'id="topic"', 'id="count"', 'not a test', 'data-topics='):
+    if marker not in pathway_page:
+        errors.append(f"Learning pathway missing required marker: {marker}")
+if not (ROOT / "schemas" / "activity-register.schema.json").is_file():
+    errors.append("Missing activity register JSON Schema")
 
 if errors:
     print("CICAN site checks FAILED:")
