@@ -94,7 +94,7 @@ except Exception as exc:
     errors.append(f"Sitemap XML invalid: {exc}")
 
 research = (ROOT / "RESEARCH-LIBRARY.md").read_text(encoding="utf-8")
-for record in ("R-001", "R-002", "R-003", "R-004", "R-005", "R-006", "R-007", "R-008", "R-009", "R-010"):
+for record in ("R-001", "R-002", "R-003", "R-004", "R-005", "R-006", "R-007", "R-008", "R-009", "R-010", "R-011", "R-012", "R-013"):
     if record not in research:
         errors.append(f"Research library missing source record {record}")
 try:
@@ -103,6 +103,8 @@ try:
     ids = [record.get("id") for record in records]
     if len(ids) != len(set(ids)):
         errors.append("Activity register contains duplicate IDs")
+    if len(records) != 16:
+        errors.append(f"Expected 16 activity records, found {len(records)}")
     if len(records) < 1:
         errors.append("Activity register contains no records")
     required_fields = ("id", "title", "age_navigation", "classification", "purpose", "steps", "adult_supervision", "hazards", "controls", "adaptations", "stop_conditions", "evidence_refs", "review_status")
@@ -122,6 +124,11 @@ index = (ROOT / "index.html").read_text(encoding="utf-8")
 for marker in ('id="beginning"', 'id="activities"', 'id="stages"', 'id="safety"', 'id="sources"', 'id="legal"', 'Skip to content', '© 2026 CICAN GEORGE ALIN'):
     if marker not in index:
         errors.append(f"Home page missing required marker: {marker}")
+
+activity_page = (ROOT / "activity-register.html").read_text(encoding="utf-8")
+for marker in ('id="search"', 'id="age"', 'id="count"', 'data-search=', 'research-library.html#R-013'):
+    if marker not in activity_page:
+        errors.append(f"Activity register missing interactive/filter marker: {marker}")
 
 if errors:
     print("CICAN site checks FAILED:")
