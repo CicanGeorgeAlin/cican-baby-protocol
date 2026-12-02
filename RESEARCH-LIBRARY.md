@@ -1,0 +1,123 @@
+# CICAN research library — evidence register
+
+**Project:** CICAN Baby Protocol  
+**Jurisdictional context:** Ireland, with international public-health evidence identified separately  
+**Register version:** 0.1  
+**Reviewed:** 2 December 2026
+
+## How to read this register
+
+This is a curated starting library, not a systematic review, clinical guideline or endorsement of CICAN. It records what each source is useful for and where its scope ends. A source should only be used to support a claim it actually makes.
+
+The age ranges in CICAN's navigation are project organisation, not developmental deadlines. Evidence for infants and children under three must not be silently extrapolated to school-age children or adolescents.
+
+## Source record R-001 — WHO / UNICEF / World Bank Group: Nurturing Care Framework
+
+- **Organisation:** World Health Organization, UNICEF, World Bank Group and partners
+- **Title:** Nurturing care for early childhood development: a framework for helping children survive and thrive to transform health and human potential
+- **Publication date:** 18 May 2018
+- **Source:** https://www.who.int/publications/i/item/9789241514064
+- **Type:** International policy and evidence framework
+- **Directly supports:** A holistic early-childhood framework linking good health, adequate nutrition, safety and security, responsive caregiving and opportunities for early learning.
+- **Use in CICAN:** Organise the under-five research framework around these connected domains; avoid treating learning activities as a substitute for health, nutrition, safety or responsive relationships.
+- **Limitations:** This is a framework for policy and coordinated action, not an individual developmental assessment, diagnostic tool, prescribed daily timetable or certification of the CICAN project.
+- **Evidence label:** Established source framework.
+
+## Source record R-002 — WHO: Improving early childhood development
+
+- **Organisation:** World Health Organization
+- **Title:** Improving early childhood development: WHO guideline
+- **Publication date:** 5 March 2020
+- **Source:** https://www.who.int/publications/i/item/97892400020986
+- **Type:** WHO guideline
+- **Directly supports:** Recommendations relating to responsive care and early-learning activities during the first three years of life; integration of responsive care and early learning with interventions for optimal nutrition; and psychosocial interventions supporting maternal mental health in early-childhood health and development services.
+- **Use in CICAN:** Treat caregiver-child interaction and responsive care as central. Avoid presenting a list of toys or lessons as a complete development model.
+- **Limitations:** The recommendations are focused on infants and children in the first three years and the services and caregivers addressed by the guideline. They are not a universal school curriculum or a direct recommendation for every later age band.
+- **Evidence label:** Established guideline recommendations.
+
+## Source record R-003 — UNICEF: Care for Child Development
+
+- **Organisation:** UNICEF; approach developed with WHO
+- **Title:** Care for Child Development
+- **Source:** https://www.unicef.org/documents/care-child-development
+- **Publication note:** UNICEF describes the approach as originally developed by UNICEF and WHO in the late 1990s and updated in 2012.
+- **Type:** Caregiver-support approach and implementation materials
+- **Directly supports:** Coaching parents and caregivers to observe, interpret and respond to children's signals, and to use play and communication to support motor, cognitive-language and social-emotional development.
+- **Use in CICAN:** Design optional caregiver-child activity examples around noticing the child's cues, following the child's interest, communicating and responding.
+- **Limitations:** This is an approach intended to be integrated into services and delivered with appropriate support; copying selected activities does not make CICAN a Care for Child Development programme or an approved provider.
+- **Evidence label:** Established programme approach; CICAN adaptation remains a project proposal.
+
+## Source record R-004 — WHO: Physical activity, sedentary behaviour and sleep under five
+
+- **Organisation:** World Health Organization
+- **Title:** Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age
+- **Publication date:** 2 April 2019
+- **Source:** https://www.who.int/publications/i/item/9789241550536
+- **Type:** Public-health guideline
+- **Directly supports:** 24-hour recommendations covering physical activity, sedentary behaviour and sleep for children under five. The guidance includes interactive floor-based play for infants and at least 30 minutes of prone tummy time spread across the day for infants not yet mobile, while awake.
+- **Use in CICAN:** Cite the WHO guideline where the under-five activity guide discusses movement, sedentary time and sleep. Keep the guidance together as a 24-hour picture rather than isolating one number.
+- **Limitations:** It applies to healthy children under five; caregivers of children with disabilities or medical conditions may need additional advice from a health professional. It is not a training prescription for older children.
+- **Evidence label:** Established public-health guideline.
+
+## Source record R-005 — WHO: Nurturing care overview
+
+- **Organisation:** World Health Organization
+- **Title:** Nurturing care for early childhood development — Child Health and Development
+- **Source:** https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/child-health/nurturing-care
+- **Type:** WHO topic overview
+- **Directly supports:** WHO's description of nurturing care as an integrated approach to health, nutrition, safety and security, responsive caregiving and early learning.
+- **Use in CICAN:** Accessible overview for readers; use the underlying framework and guidelines for detailed claims.
+- **Limitations:** A topic overview is not a replacement for the full guideline or framework.
+- **Evidence label:** Official explanatory overview.
+
+## Source record R-006 — WHO Europe: Integrated early childhood development policy framework
+
+- **Organisation:** WHO Regional Office for Europe
+- **Title:** Integrated early childhood development policy framework
+- **Source:** https://iris.who.int/bitstream/handle/10665/376708/WHO-EURO-2024-9614-49386-73866-eng.pdf
+- **Publication period:** 2024
+- **Type:** Regional policy framework
+- **Directly supports:** A coordinated approach to early childhood development combining health care, nutrition, early learning and education, caregiver support, safety and protection, and coordination across sectors.
+- **Use in CICAN:** Support the principle that development is multi-dimensional and that a website or single activity cannot replace the wider family, community and service environment.
+- **Limitations:** Regional policy framework; it is not an Irish statutory standard or a validated CICAN intervention.
+- **Evidence label:** Official regional framework.
+
+## Source record R-007 — HSE: Tummy time for babies
+
+- **Organisation:** Health Service Executive, Ireland
+- **Title:** Tummy time for babies
+- **Source:** https://www2.hse.ie/babies-children/parenting-advice/caring-for-a-new-baby/tummy-time/
+- **Type:** Irish public-health information for parents and caregivers
+- **Directly supports:** Practical HSE information about tummy time for babies.
+- **Use in CICAN:** Irish-facing practical reference for supervised awake tummy-time information. Always distinguish awake play from sleep positioning.
+- **Limitations:** Public information page, not an individual medical assessment. Follow current HSE advice and seek healthcare advice for individual concerns.
+- **Evidence label:** Official Irish health information.
+
+## Source record R-008 — HSE: Every Move Counts
+
+- **Organisation:** Health Service Executive, Ireland
+- **Title:** Every Move Counts — National Physical Activity and Sedentary Behaviour Guidelines for Ireland
+- **Source:** https://www.hse.ie/eng/about/who/healthwellbeing/our-priority-programmes/heal/every-move-counts/every-move-counts-national-physical-activity-and-sedentary-guidelines-for-ireland.pdf
+- **Type:** Irish national public-health guidance
+- **Directly supports:** Irish national guidance on physical activity and sedentary behaviour.
+- **Use in CICAN:** Prefer this national reference when explaining Irish physical-activity guidance; check the relevant age category and wording before publishing numerical recommendations.
+- **Limitations:** Do not use a recommendation for one age category as if it applied to all children. Check the original document and any updated HSE guidance before each major release.
+- **Evidence label:** Official Irish guideline.
+
+## Research gaps
+
+The following areas are not yet sufficiently sourced in this register:
+
+1. Irish early-years and primary-school curriculum alignment, including Aistear and relevant Department of Education materials.
+2. Evidence and safety standards for martial arts and organised sport by age, including Irish governing-body safeguarding requirements.
+3. Developmental and educational evidence for older children and adolescents, separated by domain and not inferred from under-five sources.
+4. Disability inclusion and adaptations, with input from qualified professionals and people with lived experience.
+5. Evidence reviews for mechanical/STEM learning activities and age-appropriate tool safety.
+
+## Review and change control
+
+- Recheck each source's live page and publication/update status before relying on it in a major release.
+- Record new sources as R-009 onwards; do not silently overwrite an old record.
+- If a source is withdrawn, superseded or materially changed, preserve the old record and add a status note.
+- Never describe WHO, UNICEF or HSE as endorsing, certifying or partnering with CICAN unless documented written evidence exists.
+- Any CICAN-designed adaptation must be labelled as a project proposal and must not be presented as a validated intervention.
