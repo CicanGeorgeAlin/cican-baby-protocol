@@ -1,0 +1,95 @@
+#!/usr/bin/env python3
+"""Dependency-free smoke checks for the CICAN Baby Protocol static site."""
+from html.parser import HTMLParser
+from pathlib import Path
+import base64
+import re
+import sys
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+errors = []
+
+class PageParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self.ids = set()
+        self.title = False
+        self.main = False
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "title":
+            self.title = True
+        if tag == "main":
+            self.main = True
+        if attrs.get("id"):
+            self.ids.add(attrs["id"])
+        for attr in ("href", "src"):
+            value = attrs.get(attr)
+            if value:
+                self.links.append(value)
+
+required_pages = [
+    "index.html", "copyright.html", "privacy.html", "terms.html",
+    "safeguarding.html", "disclaimer.html", "evidence-standard.html",
+    "legal-register.html", "404.html",
+]
+for name in required_pages:
+    path = ROOT / name
+    if not path.is_file():
+        errors.append(f"Missing required page: {name}")
+        continue
+    parser = PageParser()
+    parser.feed(path.read_text(encoding="utf-8"))
+    if not parser.title:
+        errors.append(f"{name}: missing title element")
+    if name != "404.html" and not parser.main:
+        errors.append(f"{name}: missing main element")
+    for link in parser.links:
+        if link.startswith(("https://", "http://", "mailto:", "tel:", "#", "data:")):
+            if link.startswith("#") and name == "index.html" and link[1:] not in parser.ids:
+                errors.append(f"{name}: missing anchor {link}")
+            continue
+        target = link.split("#", 1)[0].split("?", 1)[0]
+        if not target:
+            continue
+        if not (ROOT / target).exists():
+            errors.append(f"{name}: broken local link {link}")
+
+photo = ROOT / "assets" / "founder-photo.b64"
+if not photo.is_file():
+    errors.append("Missing founder photo asset")
+else:
+    try:
+        raw = base64.b64decode(photo.read_text(encoding="ascii").strip(), validate=True)
+        if not raw.startswith(bytes.fromhex("ffd8ff")):
+            errors.append("Founder photo asset is not JPEG data")
+    except Exception as exc:
+        errors.append(f"Founder photo base64 is invalid: {exc}")
+
+for asset in ("favicon.svg", "robots.txt", "sitemap.xml", ".nojekyll"):
+    if not (ROOT / asset).exists():
+        errors.append(f"Missing site asset: {asset}")
+
+try:
+    sitemap = ET.parse(ROOT / "sitemap.xml").getroot()
+    locs = [e.text or "" for e in sitemap.iter() if e.tag.endswith("loc")]
+    if not any(url.endswith("/cican-baby-protocol/") for url in locs):
+        errors.append("Sitemap is missing the home page")
+    if not any(url.endswith("/legal-register.html") for url in locs):
+        errors.append("Sitemap is missing the legal register")
+except Exception as exc:
+    errors.append(f"Sitemap XML invalid: {exc}")
+
+index = (ROOT / "index.html").read_text(encoding="utf-8")
+for marker in ('id="beginning"', 'id="stages"', 'id="safety"', 'id="sources"', 'id="legal"', 'Skip to content', '© 2026 CICAN GEORGE ALIN'):
+    if marker not in index:
+        errors.append(f"Home page missing required marker: {marker}")
+
+if errors:
+    print("CICAN site checks FAILED:")
+    for error in errors:
+        print(" -", error)
+    sys.exit(1)
+print(f"CICAN site checks passed: {len(required_pages)} pages and site assets verified.")
