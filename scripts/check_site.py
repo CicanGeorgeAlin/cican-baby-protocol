@@ -69,7 +69,7 @@ else:
     except Exception as exc:
         errors.append(f"Founder photo base64 is invalid: {exc}")
 
-for asset in ("favicon.svg", "robots.txt", "sitemap.xml", ".nojekyll"):
+for asset in ("favicon.svg", "robots.txt", "sitemap.xml", ".nojekyll", "schemas/activity-register.schema.json"):
     if not (ROOT / asset).exists():
         errors.append(f"Missing site asset: {asset}")
 
