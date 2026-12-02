@@ -89,3 +89,10 @@ No child-facing service, enrolment, payment or collection of children's personal
 - The explorer distinguishes what a source directly supports from how CICAN proposes to use it; inclusion in the register does not imply endorsement.
 
 - Evidence Explorer now shows the activity records that cite each source; sources not currently used by activities are explicitly identified.
+
+
+## Activity Review System — 2 December 2026
+
+- Added a structured review register for all 16 draft activities, with 10 review criteria covering safeguarding, hazards, age-context, accessibility, evidence, copyright, stop conditions, external review, legal scope and publication control.
+- Added a searchable review dashboard, JSON Schema, homepage and sitemap links, and automated checks that every activity is represented exactly once.
+- All activities remain `not_reviewed`. No automated check assigns reviewer approval. A reviewed-with-limitations designation requires a named reviewer and review date; this does not imply clinical validation or official endorsement.
