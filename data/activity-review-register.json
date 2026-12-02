@@ -1,0 +1,1073 @@
+{
+  "schema_version": "1.0.0",
+  "project": "CICAN Baby Protocol",
+  "review_model": "Editorial quality-control checklist; not a clinical, developmental, statutory or accreditation assessment.",
+  "status_definitions": {
+    "not_reviewed": "No formal checklist review recorded.",
+    "in_review": "A reviewer has started the checklist; publication remains draft.",
+    "changes_required": "Issues were identified; resolve and re-review before any reviewed designation.",
+    "reviewed_with_limitations": "Checklist completed by a named reviewer; limitations and scope remain visible. This does not imply clinical validation or official endorsement."
+  },
+  "criteria": [
+    {
+      "id": "safeguarding",
+      "label": "Safeguarding and supervision",
+      "question": "Are caregiver responsibilities, boundaries, and any safeguarding considerations clear for this activity?"
+    },
+    {
+      "id": "hazards",
+      "label": "Hazard identification and controls",
+      "question": "Are foreseeable hazards specific, and are controls practical, proportionate and clear?"
+    },
+    {
+      "id": "age_context",
+      "label": "Age range and individual variation",
+      "question": "Is the age-navigation label clearly non-prescriptive, with no milestone or readiness claim?"
+    },
+    {
+      "id": "accessibility",
+      "label": "Accessibility and inclusion",
+      "question": "Are sensory, communication, mobility and other access adaptations considered without stereotyping?"
+    },
+    {
+      "id": "evidence",
+      "label": "Evidence accuracy and limitations",
+      "question": "Does every cited source support the wording attributed to it, and are evidence gaps and limitations stated?"
+    },
+    {
+      "id": "copyright",
+      "label": "Copyright and permissions",
+      "question": "Are text, images, music, brands and third-party materials original, licensed, public domain or used with documented permission?"
+    },
+    {
+      "id": "stop_conditions",
+      "label": "Stop conditions and child cues",
+      "question": "Are distress, fatigue, discomfort, disengagement and relevant activity-specific stop conditions explicit?"
+    },
+    {
+      "id": "professional_review",
+      "label": "Appropriate external review",
+      "question": "Has an appropriately qualified independent reviewer examined the activity within their competence?"
+    },
+    {
+      "id": "legal_scope",
+      "label": "Legal and service-scope check",
+      "question": "Have any relevant Irish legal duties or service-specific requirements been assessed without assuming they automatically apply?"
+    },
+    {
+      "id": "publication",
+      "label": "Publication decision and version control",
+      "question": "Is the review outcome recorded, unresolved actions closed, and the published version traceable?"
+    }
+  ],
+  "records": [
+    {
+      "activity_id": "CICAN-ACT-001",
+      "title": "Responsive face-to-face interaction",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    },
+    {
+      "activity_id": "CICAN-ACT-002",
+      "title": "Supervised awake tummy-time interaction",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    },
+    {
+      "activity_id": "CICAN-ACT-003",
+      "title": "Shared picture-book looking",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    },
+    {
+      "activity_id": "CICAN-ACT-004",
+      "title": "Large-block stacking and building",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    },
+    {
+      "activity_id": "CICAN-ACT-005",
+      "title": "Child-led drawing and mark-making",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    },
+    {
+      "activity_id": "CICAN-ACT-006",
+      "title": "Cardboard design challenge",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    },
+    {
+      "activity_id": "CICAN-ACT-007",
+      "title": "Guided observation walk",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    },
+    {
+      "activity_id": "CICAN-ACT-008",
+      "title": "Source-checking mini investigation",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    },
+    {
+      "activity_id": "CICAN-ACT-009",
+      "title": "Ball rolling together",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    },
+    {
+      "activity_id": "CICAN-ACT-010",
+      "title": "Pretend shop or café",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    },
+    {
+      "activity_id": "CICAN-ACT-011",
+      "title": "Music and rhythm play",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    },
+    {
+      "activity_id": "CICAN-ACT-012",
+      "title": "Nature noticing",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    },
+    {
+      "activity_id": "CICAN-ACT-013",
+      "title": "Water-painting outdoors",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    },
+    {
+      "activity_id": "CICAN-ACT-014",
+      "title": "Everyday sorting with large objects",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    },
+    {
+      "activity_id": "CICAN-ACT-015",
+      "title": "Family digital-safety conversation",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    },
+    {
+      "activity_id": "CICAN-ACT-016",
+      "title": "Collaborative story-making",
+      "review_status": "not_reviewed",
+      "reviewer": "",
+      "review_date": "",
+      "version_reviewed": "1.0.0",
+      "criterion_results": [
+        {
+          "criterion_id": "safeguarding",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "hazards",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "age_context",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "accessibility",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "evidence",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "copyright",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "stop_conditions",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "professional_review",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "legal_scope",
+          "status": "not_assessed",
+          "notes": ""
+        },
+        {
+          "criterion_id": "publication",
+          "status": "not_assessed",
+          "notes": ""
+        }
+      ],
+      "outstanding_actions": [],
+      "decision_note": "No review decision recorded. Activity remains a draft CICAN proposal.",
+      "publication_gate": "Do not present as reviewed or validated until a documented, competent review has been completed."
+    }
+  ]
+}
