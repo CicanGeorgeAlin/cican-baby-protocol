@@ -28,6 +28,11 @@ A static, mobile-first GitHub Pages site. No external JavaScript libraries or tr
 This repository is an independent educational research project, not a validated clinical programme and not medical, psychological, legal or professional training advice. It must be reviewed by qualified child-development professionals and an Irish legal adviser before being presented as a formal programme. A disclaimer cannot guarantee immunity from liability.
 
 
+## Evidence Explorer
+
+- [Evidence Explorer](evidence-explorer.html) — search source records and inspect scope, CICAN use and limitations.
+- [Structured source register](data/source-register.json) · [Source register JSON Schema](schemas/source-register.schema.json)
+
 ## Learning pathway
 
 - [Learning pathway](learning-pathway.html) — browse optional activities by topic and age-navigation range; not a developmental sequence.
