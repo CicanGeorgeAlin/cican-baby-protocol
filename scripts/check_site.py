@@ -34,7 +34,7 @@ class PageParser(HTMLParser):
 required_pages = [
     "index.html", "copyright.html", "privacy.html", "terms.html",
     "safeguarding.html", "disclaimer.html", "evidence-standard.html",
-    "legal-register.html", "activity-guide.html", "activity-register.html", "learning-pathway.html", "evidence-explorer.html", "project-status.html", "research-library.html", "protocol-spec.html", "404.html",
+    "legal-register.html", "activity-guide.html", "activity-register.html", "learning-pathway.html", "evidence-explorer.html", "activity-review.html", "project-status.html", "research-library.html", "protocol-spec.html", "404.html",
 ]
 for name in required_pages:
     path = ROOT / name
@@ -69,7 +69,7 @@ else:
     except Exception as exc:
         errors.append(f"Founder photo base64 is invalid: {exc}")
 
-for asset in ("favicon.svg", "robots.txt", "sitemap.xml", ".nojekyll", "schemas/activity-register.schema.json", "schemas/source-register.schema.json", "data/source-register.json"):
+for asset in ("favicon.svg", "robots.txt", "sitemap.xml", ".nojekyll", "schemas/activity-register.schema.json", "schemas/source-register.schema.json", "data/source-register.json", "schemas/activity-review-register.schema.json", "data/activity-review-register.json"):
     if not (ROOT / asset).exists():
         errors.append(f"Missing site asset: {asset}")
 
@@ -161,6 +161,22 @@ try:
 except Exception as exc:
     errors.append(f"Source register validation failed: {exc}")
 
+review_data = json.loads((ROOT / "data" / "activity-review-register.json").read_text(encoding="utf-8"))
+review_schema = json.loads((ROOT / "schemas" / "activity-review-register.schema.json").read_text(encoding="utf-8"))
+review_records = review_data.get("records", [])
+review_ids = [record.get("activity_id") for record in review_records]
+if len(review_records) != len(records) or set(review_ids) != {record.get("id") for record in records}:
+    errors.append("Activity review register must cover every activity exactly once")
+if len(review_data.get("criteria", [])) != 10:
+    errors.append("Activity review register must contain 10 review criteria")
+for review in review_records:
+    if review.get("review_status") != "not_reviewed" and not review.get("reviewer"):
+        errors.append(f"{review.get('activity_id')} has a review status without a named reviewer")
+    if review.get("review_status") == "reviewed_with_limitations" and not review.get("review_date"):
+        errors.append(f"{review.get('activity_id')} is marked reviewed without a review date")
+if review_schema.get("$schema") != "https://json-schema.org/draft/2020-12/schema":
+    errors.append("Activity review schema must declare JSON Schema 2020-12")
+
 spec = (ROOT / "PROTOCOL-SPEC.md").read_text(encoding="utf-8")
 for domain in ("Good health", "Adequate nutrition", "Safety and security", "Responsive caregiving", "Opportunities for early learning"):
     if domain not in spec:
@@ -187,6 +203,11 @@ evidence_page = (ROOT / "evidence-explorer.html").read_text(encoding="utf-8")
 for marker in ('id="search"', 'id="jurisdiction"', 'id="type"', 'data/source-register.json', 'CICAN use: ', 'Limitations: ', 'Activities referencing this source', 'activity-register.html#'):
     if marker not in evidence_page:
         errors.append(f"Evidence Explorer missing required marker: {marker}")
+
+review_page = (ROOT / "activity-review.html").read_text(encoding="utf-8")
+for marker in ('id="search"', 'id="status"', 'data/activity-review-register.json', 'Publication gate:', 'All 16 activities remain drafts'):
+    if marker not in review_page:
+        errors.append(f"Activity Review page missing required marker: {marker}")
 
 if errors:
     print("CICAN site checks FAILED:")
