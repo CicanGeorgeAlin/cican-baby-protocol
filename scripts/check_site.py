@@ -137,7 +137,7 @@ try:
         errors.append("Source register contains duplicate IDs")
     if len(source_records) != 18 or source_data.get("source_count") != 18:
         errors.append(f"Expected 18 research sources, found {len(source_records)}")
-    source_fields = ("id", "title", "organisation", "source_type", "jurisdiction", "sources", "directly_supports", "cican_use", "limitations", "evidence_label")
+    source_fields = ("id", "title", "organisation", "source_type", "jurisdiction", "sources", "directly_supports", "cican_use", "limitations", "evidence_label", "activity_refs")
     for record in source_records:
         for field in source_fields:
             if not record.get(field):
@@ -146,6 +146,11 @@ try:
             errors.append(f"Source {record.get('id', 'unknown')} has invalid jurisdiction")
         if not record.get("sources") or any(not url.startswith("https://") for url in record.get("sources", [])):
             errors.append(f"Source {record.get('id', 'unknown')} has invalid source URLs")
+    activity_ids = {record.get("id") for record in records}
+    for record in source_records:
+        for activity_id in record.get("activity_refs", []):
+            if activity_id not in activity_ids:
+                errors.append(f"Source {record.get('id', 'unknown')} references unknown activity {activity_id}")
     source_schema = json.loads((ROOT / "schemas" / "source-register.schema.json").read_text(encoding="utf-8"))
     if source_schema.get("$schema") != "https://json-schema.org/draft/2020-12/schema":
         errors.append("Source schema must declare JSON Schema 2020-12")
@@ -179,7 +184,7 @@ if not (ROOT / "schemas" / "activity-register.schema.json").is_file():
     errors.append("Missing activity register JSON Schema")
 
 evidence_page = (ROOT / "evidence-explorer.html").read_text(encoding="utf-8")
-for marker in ('id="search"', 'id="jurisdiction"', 'id="type"', 'data/source-register.json', 'CICAN use: ', 'Limitations: '):
+for marker in ('id="search"', 'id="jurisdiction"', 'id="type"', 'data/source-register.json', 'CICAN use: ', 'Limitations: ', 'Activities referencing this source', 'activity-register.html#'):
     if marker not in evidence_page:
         errors.append(f"Evidence Explorer missing required marker: {marker}")
 
