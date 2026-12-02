@@ -63,3 +63,11 @@ No child-facing service, enrolment, payment or collection of children's personal
 - Added Irish source records R-011 to R-013 covering HSE play guidance, non-food choking risks and Coimisiún na Meán parent guidance.
 - Quality checks now require all 13 research records, exactly 16 activity records, required record fields and activity-register filter controls.
 - All activities remain draft examples; citations do not constitute endorsement or validation.
+
+
+## Research and validation update — 2 December 2026
+
+- Research library now contains 18 source records, including Irish inclusion guidance (AIM), Children First safeguarding guidance (Tusla / Government), and NCCA / Department of Education STEM framework and policy sources.
+- Activity records link to source IDs where the source provides relevant context; these links do not imply endorsement or activity validation.
+- Added `schemas/activity-register.schema.json` (JSON Schema 2020-12) and expanded automated checks for schema validity, unique activity IDs, required fields, array types and known evidence references.
+- The 16 activity records remain illustrative CICAN proposals or adaptations. No clinical, developmental or educational outcome is guaranteed.
