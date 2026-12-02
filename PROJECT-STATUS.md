@@ -55,3 +55,11 @@ No child-facing service, enrolment, payment or collection of children's personal
 2. Build activity records with unique IDs, hazards, adaptations, child choice and exact source links.
 3. Keep the 0.1 specification under change control and do not call it validated.
 4. Arrange external professional review before publishing any claim of validation or programme effectiveness.
+
+
+## Latest catalogue update — 2 December 2026
+
+- Activity register expanded to 16 draft records and includes client-side text search and age-range filtering.
+- Added Irish source records R-011 to R-013 covering HSE play guidance, non-food choking risks and Coimisiún na Meán parent guidance.
+- Quality checks now require all 13 research records, exactly 16 activity records, required record fields and activity-register filter controls.
+- All activities remain draft examples; citations do not constitute endorsement or validation.
