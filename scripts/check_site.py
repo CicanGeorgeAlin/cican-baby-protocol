@@ -33,7 +33,7 @@ class PageParser(HTMLParser):
 required_pages = [
     "index.html", "copyright.html", "privacy.html", "terms.html",
     "safeguarding.html", "disclaimer.html", "evidence-standard.html",
-    "legal-register.html", "activity-guide.html", "404.html",
+    "legal-register.html", "activity-guide.html", "project-status.html", "404.html",
 ]
 for name in required_pages:
     path = ROOT / name
