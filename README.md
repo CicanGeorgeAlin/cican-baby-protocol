@@ -28,6 +28,11 @@ A static, mobile-first GitHub Pages site. No external JavaScript libraries or tr
 This repository is an independent educational research project, not a validated clinical programme and not medical, psychological, legal or professional training advice. It must be reviewed by qualified child-development professionals and an Irish legal adviser before being presented as a formal programme. A disclaimer cannot guarantee immunity from liability.
 
 
+## Change Log and Incident Governance
+
+- [Change Log](change-log.html) — dated project history and privacy-safe incident governance.
+- [Change log data](data/project-change-log.json) · [Change log schema](schemas/project-change-log.schema.json)
+
 ## Activity Review System
 
 - [Activity Review System](activity-review.html) — review checklist, review states and publication gates for all 16 activities.
