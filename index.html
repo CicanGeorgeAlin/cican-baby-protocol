@@ -11,6 +11,14 @@
 a{color:inherit}button{font:inherit}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--line)}.brand{font-weight:850;letter-spacing:.13em;font-size:13px}.brand span{color:var(--accent)}.nav a{font-size:13px;text-decoration:none;color:var(--muted);margin-left:20px}.hero{padding:76px 0 56px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}.eyebrow{color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.hero h1{font-size:clamp(42px,7vw,82px);line-height:.98;letter-spacing:-.06em;margin:18px 0}.hero h1 em{font-style:normal;color:var(--accent)}.lead{max-width:620px;color:var(--muted);font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:750;font-size:13px;background:var(--accent);color:#10140b}.btn.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}.orbit{min-height:320px;display:grid;place-items:center;position:relative}.ring{width:min(290px,70vw);aspect-ratio:1;border:1px solid #536071;border-radius:50%;display:grid;place-items:center;position:relative;box-shadow:0 0 90px #9dcf4b12,inset 0 0 70px #9dcf4b0b}.ring:before,.ring:after{content:"";position:absolute;border:1px solid #394454;border-radius:50%}.ring:before{inset:23px}.ring:after{inset:52px}.core{text-align:center;z-index:1}.core strong{display:block;font-size:42px;letter-spacing:-.08em}.core small{color:var(--accent);letter-spacing:.18em;font-size:10px;font-weight:800}.node{position:absolute;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:9px 12px;font-size:11px;font-weight:750}.n1{top:18px;left:8px}.n2{top:48px;right:-2px}.n3{bottom:38px;right:0}.n4{bottom:16px;left:0}
 section{padding:48px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}.section-head h2{font-size:clamp(26px,4vw,40px);line-height:1.05;letter-spacing:-.04em;margin:8px 0}.section-head p{max-width:470px;color:var(--muted);margin:0;font-size:14px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.card{background:linear-gradient(160deg,#171e28,#10141b);border:1px solid var(--line);border-radius:var(--radius);padding:19px;min-height:190px}.age{color:var(--accent);font-size:12px;font-weight:850;letter-spacing:.1em}.card h3{margin:10px 0 8px;font-size:18px}.card p{color:var(--muted);font-size:13px;margin:0}.tag{display:inline-block;margin-top:15px;border:1px solid #394453;color:#c5d0dc;padding:4px 8px;border-radius:99px;font-size:10px}
 .tracks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.track{padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}.symbol{font-size:25px}.track h3{margin:10px 0 5px}.track p{font-size:13px;color:var(--muted);margin:0}.martial{border-color:#5a6940;background:linear-gradient(140deg,#1c2517,#101510)}.safety{border:1px solid #725047;background:#211714;border-radius:var(--radius);padding:24px}.safety h2{margin:0 0 8px}.safety p,.safety li{color:#d7c6c0;font-size:14px}.safety strong{color:#fff}.source-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.source{padding:15px;border:1px solid var(--line);border-radius:14px;text-decoration:none;background:var(--panel);display:block}.source b{display:block;font-size:14px}.source small{color:var(--muted)}footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--muted);font-size:12px}.footerrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.notice{font-size:12px;color:var(--muted);max-width:800px}
+
+.founder-story{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:30px;align-items:center;padding:26px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,#171d26,#0e1218)}
+.founder-photo{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:20px;filter:grayscale(1);background:#202630}
+.founder-copy h2{font-size:clamp(30px,4vw,48px);line-height:1.02;letter-spacing:-.05em;margin:12px 0}
+.founder-copy p{color:var(--muted);max-width:570px}
+.founder-note{font-size:11px;color:#8793a1;letter-spacing:.04em}
+@media(max-width:720px){.founder-story{grid-template-columns:1fr;padding:14px;gap:20px}.founder-photo{max-height:420px;object-position:center 35%}}
+
 @media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:54px}.orbit{min-height:280px}.grid{grid-template-columns:repeat(2,1fr)}.tracks{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:10px}}
 @media(max-width:520px){.nav a{margin-left:10px;font-size:11px}.nav .hide{display:none}.grid{grid-template-columns:1fr}.card{min-height:0}.hero h1{font-size:48px}.source-list{grid-template-columns:1fr}.wrap{width:min(100% - 28px,1120px)}}
 </style>
@@ -22,6 +30,20 @@ section{padding:48px 0}.section-head{display:flex;justify-content:space-between;
 <div><div class="eyebrow">A lifelong development framework</div><h1>Grow with<br><em>purpose.</em></h1><p class="lead">An evidence-led framework for nurturing a child's mind, movement, practical curiosity and character — from the earliest months through adolescence.</p><div class="actions"><a class="btn" href="#stages">Explore the framework</a><a class="btn secondary" href="#sources">Read the evidence</a></div></div>
 <div class="orbit" aria-label="The four connected areas of development"><div class="ring"><div class="core"><strong>CICAN</strong><small>DEVELOPMENT</small></div><span class="node n1">MIND</span><span class="node n2">MOVEMENT</span><span class="node n3">CHARACTER</span><span class="node n4">MAKING</span></div></div>
 </div>
+
+<section class="wrap" id="beginning" aria-labelledby="beginning-title">
+<div class="founder-story">
+<img class="founder-photo" id="founder-photo" alt="A childhood photograph of CICAN GEORGE ALIN at around one year old" loading="lazy">
+<div class="founder-copy">
+<div class="eyebrow">The beginning / A personal origin</div>
+<h2 id="beginning-title">Every journey begins somewhere.</h2>
+<p>This is the founder, CICAN GEORGE ALIN, at around one year old. The photograph is part of the story behind the CICAN Baby Protocol: a reminder that every person begins life needing care, patience, protection, encouragement and room to grow.</p>
+<p>The protocol is built around that principle — supporting each stage of development with curiosity, practical learning, movement, wellbeing and respect for the child's individuality.</p>
+<div class="founder-note">A personal childhood photograph shared by the founder.</div>
+</div>
+</div>
+</section>
+
 <section class="wrap" id="stages"><div class="section-head"><div><div class="eyebrow">01 / Development map</div><h2>One childhood. Many stages.</h2></div><p>Age bands are planning guides, not deadlines or tests. Development varies; adapt activities to the individual child and seek professional advice when needed.</p></div>
 <div class="grid">
 <article class="card"><div class="age">0–12 MONTHS</div><h3>Connection & discovery</h3><p>Responsive caregiving, sensory exploration, safe floor play, early communication and emerging movement.</p><span class="tag">Bond · Notice · Respond</span></article>
@@ -57,4 +79,10 @@ section{padding:48px 0}.section-head{display:flex;justify-content:space-between;
 </div></section>
 </main>
 <footer><div class="wrap footerrow"><div><strong style="color:#f4f6f8;letter-spacing:.12em">CICAN BABY PROTOCOL</strong><br>Founder: CICAN GEORGE ALIN</div><div>Evidence-led. Child-centred. Safety first.<br><span>Independent educational research initiative · Ireland</span></div></div></footer>
+<script>
+fetch('./assets/founder-photo.b64')
+  .then(response => { if (!response.ok) throw new Error('Photo unavailable'); return response.text(); })
+  .then(encoded => { document.getElementById('founder-photo').src = 'data:image/jpeg;base64,' + encoded.trim(); })
+  .catch(() => { document.getElementById('founder-photo').alt = 'Founder childhood photograph could not be loaded'; });
+</script>
 </body></html>
