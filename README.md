@@ -28,6 +28,11 @@ A static, mobile-first GitHub Pages site. No external JavaScript libraries or tr
 This repository is an independent educational research project, not a validated clinical programme and not medical, psychological, legal or professional training advice. It must be reviewed by qualified child-development professionals and an Irish legal adviser before being presented as a formal programme. A disclaimer cannot guarantee immunity from liability.
 
 
+## Activity Review System
+
+- [Activity Review System](activity-review.html) — review checklist, review states and publication gates for all 16 activities.
+- [Activity review register](data/activity-review-register.json) · [Review register JSON Schema](schemas/activity-review-register.schema.json)
+
 ## Evidence Explorer
 
 - [Evidence Explorer](evidence-explorer.html) — search source records and inspect scope, CICAN use and limitations.
