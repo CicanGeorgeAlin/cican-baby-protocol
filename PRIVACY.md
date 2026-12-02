@@ -24,9 +24,15 @@ The current website does not intentionally set analytics, advertising or prefere
 
 Where the project itself processes personal data, it must identify and document an appropriate legal basis under Article 6 GDPR and provide the required information. The founder story is a limited publication of the founder's own name and childhood image, supplied by the founder for this project. The project must retain evidence of the relevant permission and verify any third-party photograph rights before relying on them.
 
-This notice does not claim that one lawful basis automatically covers every future use. Any new processing — especially information about children, health, special-category data, registrations or direct communications — requires a fresh assessment before launch.
+This notice does not claim that one lawful basis automatically covers every future use. Any new processing — especially information about children, health, special-category data, registrations or direct communications — requires a fresh assessment before launch. The project's own controller contact details and the exact processing roles for the founder photograph and website publication must be documented before treating this as a complete GDPR transparency notice.
 
-## 5. Your rights and contact
+## 5. Controller identity, contact and your rights
+
+The project editor identified on this site is CICAN GEORGE ALIN. The site does not currently publish a dedicated private privacy contact address or a separate data protection officer contact. This is a known limitation of the current notice, not a claim that a public GitHub issue is an appropriate channel for exercising GDPR rights. Do not put a rights request, personal data or confidential material in a public issue. A private contact route and a documented controller/contact assessment must be established before the project begins collecting visitor information or offering services. For personal data handled by GitHub as hosting provider, use GitHub's own privacy channels and notice.
+
+Depending on the circumstances and applicable law, data protection rights may include access, rectification, erasure, restriction, objection and complaint to the Data Protection Commission. These rights are subject to legal conditions and exceptions.
+
+## 6. Your rights and contact
 
 Depending on the circumstances and applicable law, data protection rights may include access, rectification, erasure, restriction, objection and complaint to the Data Protection Commission. These rights are subject to legal conditions and exceptions.
 
@@ -35,11 +41,11 @@ For a privacy query, use the repository issue page: https://github.com/CicanGeor
 Irish Data Protection Commission:
 https://www.dataprotection.ie/
 
-## 6. Children
+## 7. Children
 
 The site is intended to explain an adult-led educational research project. It is not designed to collect information directly from children. Do not send children's names, photographs, contact details, school details, location data or health information through public repository tools.
 
-## 7. Changes
+## 8. Changes
 
 This notice must be reviewed whenever the site's functionality, hosting, data collection, embedded services or purpose changes. The date at the top indicates the latest editorial review, not a guarantee of legal compliance.
 
