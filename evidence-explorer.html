@@ -21,7 +21,12 @@ function render(){
   if(r.publication_date)card.append(el('p','', 'Publication: '+r.publication_date));
   card.append(el('p','',r.directly_supports));
   const details=el('details');details.append(el('summary','',"CICAN use and source limitations"),el('p','', 'CICAN use: '+r.cican_use),el('p','', 'Limitations: '+r.limitations),el('p','muted','Evidence label: '+r.evidence_label));card.append(details);
-  const links=el('div','sources');for(let i=0;i<r.sources.length;i++){const a=el('a','',r.sources.length>1?'Open source '+(i+1):'Open original source');a.href=r.sources[i];a.target='_blank';a.rel='noopener noreferrer';links.append(a);}card.append(links);results.append(card);
+  const links=el('div','sources');for(let i=0;i<r.sources.length;i++){const a=el('a','',r.sources.length>1?'Open source '+(i+1):'Open original source');a.href=r.sources[i];a.target='_blank';a.rel='noopener noreferrer';links.append(a);}card.append(links);
+  const related=el('details');related.append(el('summary','',"Activities referencing this source"));
+  const refs=el('div','sources');
+  if(r.activity_refs&&r.activity_refs.length){for(const id of r.activity_refs){const a=el('a','',id);a.href='./activity-register.html#'+id;refs.append(a);}}
+  else{refs.append(el('span','muted','Not currently cited by an activity record.'));}
+  related.append(refs);card.append(related);results.append(card);
  }
  count.textContent=found.length+' of '+records.length+' sources';empty.hidden=found.length!==0;
 }
