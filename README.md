@@ -31,7 +31,7 @@ This repository is an independent educational research project, not a validated 
 ## Evidence Explorer
 
 - [Evidence Explorer](evidence-explorer.html) — search source records and inspect scope, CICAN use and limitations.
-- [Structured source register](data/source-register.json) · [Source register JSON Schema](schemas/source-register.schema.json)
+- [Structured source register](data/source-register.json) — includes reverse activity references · [Source register JSON Schema](schemas/source-register.schema.json)
 
 ## Learning pathway
 
