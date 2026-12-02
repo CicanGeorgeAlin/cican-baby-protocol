@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "project": "CICAN Baby Protocol",
   "status": "Illustrative activity records; not a validated programme",
   "reviewed": "2026-12-02",
@@ -39,7 +39,11 @@
         "R-014",
         "R-015"
       ],
-      "review_status": "Draft; external professional review not completed"
+      "review_status": "Draft; external professional review not completed",
+      "pathway_topics": [
+        "Responsive interaction",
+        "Communication"
+      ]
     },
     {
       "id": "CICAN-ACT-002",
@@ -77,7 +81,11 @@
         "R-004",
         "R-007"
       ],
-      "review_status": "Draft; confirm current HSE source wording before each major release"
+      "review_status": "Draft; confirm current HSE source wording before each major release",
+      "pathway_topics": [
+        "Movement and play",
+        "Caregiver interaction"
+      ]
     },
     {
       "id": "CICAN-ACT-003",
@@ -115,7 +123,11 @@
         "R-014",
         "R-015"
       ],
-      "review_status": "Draft; CICAN proposal, not a validated intervention"
+      "review_status": "Draft; CICAN proposal, not a validated intervention",
+      "pathway_topics": [
+        "Books and stories",
+        "Communication"
+      ]
     },
     {
       "id": "CICAN-ACT-004",
@@ -157,7 +169,11 @@
         "R-017",
         "R-018"
       ],
-      "review_status": "Draft; project idea, not evidence of a guaranteed developmental outcome"
+      "review_status": "Draft; project idea, not evidence of a guaranteed developmental outcome",
+      "pathway_topics": [
+        "Building and STEM",
+        "Creative play"
+      ]
     },
     {
       "id": "CICAN-ACT-005",
@@ -196,7 +212,11 @@
         "R-014",
         "R-015"
       ],
-      "review_status": "Draft; project proposal; no efficacy claim"
+      "review_status": "Draft; project proposal; no efficacy claim",
+      "pathway_topics": [
+        "Creative expression",
+        "Fine-motor play"
+      ]
     },
     {
       "id": "CICAN-ACT-006",
@@ -239,7 +259,11 @@
         "R-017",
         "R-018"
       ],
-      "review_status": "Draft; project proposal; safety review required before public workshop use"
+      "review_status": "Draft; project proposal; safety review required before public workshop use",
+      "pathway_topics": [
+        "Building and STEM",
+        "Creative expression"
+      ]
     },
     {
       "id": "CICAN-ACT-007",
@@ -276,7 +300,11 @@
       "evidence_refs": [
         "R-009"
       ],
-      "review_status": "Draft; project proposal; route-specific risk assessment required"
+      "review_status": "Draft; project proposal; route-specific risk assessment required",
+      "pathway_topics": [
+        "Outdoor observation",
+        "Nature and environment"
+      ]
     },
     {
       "id": "CICAN-ACT-008",
@@ -316,7 +344,11 @@
         "R-017",
         "R-018"
       ],
-      "review_status": "Draft; project proposal; not a validated educational intervention"
+      "review_status": "Draft; project proposal; not a validated educational intervention",
+      "pathway_topics": [
+        "Research and media literacy",
+        "Critical thinking"
+      ]
     },
     {
       "id": "CICAN-ACT-009",
@@ -347,7 +379,11 @@
       "evidence_refs": [
         "R-011"
       ],
-      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed",
+      "pathway_topics": [
+        "Movement and play",
+        "Turn-taking"
+      ]
     },
     {
       "id": "CICAN-ACT-010",
@@ -379,7 +415,11 @@
         "R-009",
         "R-011"
       ],
-      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed",
+      "pathway_topics": [
+        "Pretend play",
+        "Communication"
+      ]
     },
     {
       "id": "CICAN-ACT-011",
@@ -412,7 +452,11 @@
         "R-003",
         "R-011"
       ],
-      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed",
+      "pathway_topics": [
+        "Music and rhythm",
+        "Creative expression"
+      ]
     },
     {
       "id": "CICAN-ACT-012",
@@ -444,7 +488,11 @@
         "R-009",
         "R-011"
       ],
-      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed",
+      "pathway_topics": [
+        "Outdoor observation",
+        "Nature and environment"
+      ]
     },
     {
       "id": "CICAN-ACT-013",
@@ -476,7 +524,11 @@
         "R-009",
         "R-011"
       ],
-      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed",
+      "pathway_topics": [
+        "Creative expression",
+        "Outdoor play"
+      ]
     },
     {
       "id": "CICAN-ACT-014",
@@ -509,7 +561,11 @@
         "R-011",
         "R-012"
       ],
-      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed",
+      "pathway_topics": [
+        "Sorting and patterns",
+        "Early mathematical thinking"
+      ]
     },
     {
       "id": "CICAN-ACT-015",
@@ -540,7 +596,11 @@
       "evidence_refs": [
         "R-013"
       ],
-      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed",
+      "pathway_topics": [
+        "Digital safety",
+        "Communication"
+      ]
     },
     {
       "id": "CICAN-ACT-016",
@@ -574,7 +634,12 @@
         "R-014",
         "R-015"
       ],
-      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed",
+      "pathway_topics": [
+        "Books and stories",
+        "Creative expression",
+        "Communication"
+      ]
     }
   ]
 }
