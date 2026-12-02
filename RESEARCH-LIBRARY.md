@@ -127,6 +127,40 @@ The age ranges in CICAN's navigation are project organisation, not developmental
 - **Limitations:** General sport guidance does not establish that CICAN is a sporting organisation, that a particular martial art is suitable at a particular age, or that a coach is qualified. Applicability and legal duties require a separate assessment.
 - **Evidence label:** Official Irish sport-sector guidance.
 
+
+## Source record R-011 — HSE: Play and toys to help your child develop
+
+- **Organisation:** Health Service Executive, Ireland
+- **Title:** Play and toys to help your child develop
+- **Source:** https://www2.hse.ie/babies-children/play/play-toys/
+- **Type:** Irish public-health information for parents and caregivers
+- **Directly supports:** Offering varied, enjoyable play; choosing toys and activities suited to a child's age and developmental stage; adult supervision; checking toys are intact and avoiding choking and strangulation risks; noticing when a child needs a change or a break.
+- **Use in CICAN:** General safety and design principles for optional play ideas. The HSE examples include blocks, balls, cardboard boxes and arts and crafts.
+- **Limitations:** General parent guidance, not approval of any CICAN activity or a substitute for individual advice.
+- **Evidence label:** Official Irish health information.
+
+## Source record R-012 — HSE: Household choking risks
+
+- **Organisation:** Health Service Executive, Ireland
+- **Title:** Household choking risks for babies and children
+- **Source:** https://www2.hse.ie/babies-children/child-safety/choking-strangulation-suffocation/non-food-choking-risks/
+- **Type:** Irish child-safety information
+- **Directly supports:** Examples of non-food choking hazards and precautions, including supervision, keeping small items out of reach, age-appropriate toys, battery safety and balloon risks.
+- **Use in CICAN:** Screen materials and activity setups for small parts and other non-food choking hazards.
+- **Limitations:** This page is safety information, not an activity curriculum or individual risk assessment.
+- **Evidence label:** Official Irish safety information.
+
+## Source record R-013 — Coimisiún na Meán: Information for parents
+
+- **Organisation:** Coimisiún na Meán, Ireland
+- **Title:** Information for parents
+- **Source:** https://www.cnam.ie/general-public/guides-resources/for-parents/
+- **Type:** Irish online-safety and media-literacy guidance
+- **Directly supports:** Ongoing conversations with children about online experiences, encouraging them to seek help from trusted adults, learning how to block or report harmful content, and thinking critically about online information. It advises that younger children should use AI tools only with adult supervision, if at all.
+- **Use in CICAN:** Inform optional family discussion prompts about online safety and critical evaluation; avoid encouraging unsupervised use of AI tools by children.
+- **Limitations:** Does not establish age-readiness for a particular platform or tool and is not a substitute for platform-specific safety settings or adult judgement.
+- **Evidence label:** Official Irish media-regulator guidance.
+
 ## Research gaps
 
 The following areas are not yet sufficiently sourced in this register:
