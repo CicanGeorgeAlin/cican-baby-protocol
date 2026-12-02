@@ -35,7 +35,9 @@
       "evidence_refs": [
         "R-002",
         "R-003",
-        "R-005"
+        "R-005",
+        "R-014",
+        "R-015"
       ],
       "review_status": "Draft; external professional review not completed"
     },
@@ -109,7 +111,9 @@
       "evidence_refs": [
         "R-002",
         "R-003",
-        "R-009"
+        "R-009",
+        "R-014",
+        "R-015"
       ],
       "review_status": "Draft; CICAN proposal, not a validated intervention"
     },
@@ -147,7 +151,11 @@
       ],
       "evidence_refs": [
         "R-003",
-        "R-009"
+        "R-009",
+        "R-014",
+        "R-015",
+        "R-017",
+        "R-018"
       ],
       "review_status": "Draft; project idea, not evidence of a guaranteed developmental outcome"
     },
@@ -184,7 +192,9 @@
         "Child becomes frustrated, tired or wishes to stop."
       ],
       "evidence_refs": [
-        "R-009"
+        "R-009",
+        "R-014",
+        "R-015"
       ],
       "review_status": "Draft; project proposal; no efficacy claim"
     },
@@ -225,7 +235,9 @@
         "Materials become damaged or sharp, the child becomes distressed, or supervision is unavailable."
       ],
       "evidence_refs": [
-        "R-009"
+        "R-009",
+        "R-017",
+        "R-018"
       ],
       "review_status": "Draft; project proposal; safety review required before public workshop use"
     },
@@ -300,7 +312,9 @@
       ],
       "evidence_refs": [
         "R-001",
-        "R-006"
+        "R-006",
+        "R-017",
+        "R-018"
       ],
       "review_status": "Draft; project proposal; not a validated educational intervention"
     },
@@ -556,7 +570,9 @@
       ],
       "evidence_refs": [
         "R-003",
-        "R-009"
+        "R-009",
+        "R-014",
+        "R-015"
       ],
       "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
     }
