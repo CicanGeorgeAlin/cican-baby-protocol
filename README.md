@@ -28,6 +28,11 @@ A static, mobile-first GitHub Pages site. No external JavaScript libraries or tr
 This repository is an independent educational research project, not a validated clinical programme and not medical, psychological, legal or professional training advice. It must be reviewed by qualified child-development professionals and an Irish legal adviser before being presented as a formal programme. A disclaimer cannot guarantee immunity from liability.
 
 
+## Research and protocol architecture
+
+- [Research library](research-library.html) · [Source Markdown](RESEARCH-LIBRARY.md)
+- [Protocol specification 0.1](protocol-spec.html) · [Source Markdown](PROTOCOL-SPEC.md)
+
 ## Project status
 
 - [Project status and release gates](project-status.html) · [Source Markdown](PROJECT-STATUS.md)
