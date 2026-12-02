@@ -4,7 +4,9 @@
 **Jurisdictional focus:** Republic of Ireland and applicable European Union law  
 **Reviewed:** 2 December 2026
 
-This register is a working issue-spotting document, not a declaration that every listed law applies to the present website. Applicability depends on what the project actually does, who operates it, whether services are offered, and what personal data or commercial arrangements exist. A qualified Irish solicitor must review the register before any child-facing, paid or regulated activity begins.
+**Primary current consolidation checked:** [Revised Children First Act 2015 — Law Reform Commission, updated to 23 June 2026](https://revisedacts.lawreform.ie/eli/2015/act/36/revised/en/html)
+
+This register is a working issue-spotting document, not a declaration that every listed law applies to the present website. The revised Children First Act consolidation was checked for this review; check the current text and commencement/implementation instruments again before relying on it for a live service. Applicability depends on what the project actually does, who operates it, whether services are offered, and what personal data or commercial arrangements exist. A qualified Irish solicitor must review the register before any child-facing, paid or regulated activity begins.
 
 ## A. Current website: legal areas to manage now
 
@@ -48,12 +50,13 @@ Official sources:
 
 - The Convention provides a rights-based framework, including best interests, protection, development and the child's views.
 - Children First guidance supports recognition and reporting of abuse and neglect and describes good safeguarding practice.
-- The Children First Act 2015 places specific statutory duties on defined categories of persons and organisations, including providers of relevant services. Whether a future CICAN activity is a relevant service must be assessed against the Act and the actual activity.
+- The Children First Act 2015 places specific statutory duties on defined categories of persons and organisations, including providers of relevant services. A relevant service is defined by the work or activity in Schedule 1. Part 2's statutory 'provider' definition also has a specific organisational element: in respect of that service, the person employs at least one other person, contracts another person to provide it, or permits another person to undertake the relevant work on their behalf. Section 9 contains specified exclusions. The exact service, structure and facts must therefore be assessed; it is not safe to assume that every website, solo activity or future class automatically falls within the same statutory category.
 - Where required, complete a service-specific risk assessment and Child Safeguarding Statement before providing the relevant service.
 - Do not claim that a general website safeguarding policy is itself a statutory Child Safeguarding Statement.
 
 Official sources:
-- [Children First Act 2015](https://www.irishstatutebook.ie/eli/2015/act/36/enacted/en/html)
+- [Revised Children First Act 2015 — Law Reform Commission (updated 23 June 2026)](https://revisedacts.lawreform.ie/eli/2015/act/36/revised/en/html)
+- [Children First Act 2015 as originally enacted — Irish Statute Book](https://www.irishstatutebook.ie/eli/2015/act/36/enacted/en/html)
 - [Children First: National Guidance 2017 (updated 2025)](https://www.gov.ie/en/department-of-children-disability-and-equality/publications/children-first-national-guidelines-for-the-protection-and-welfare-of-children-2017/)
 - [UN Convention on the Rights of the Child — UNICEF overview](https://www.unicef.org/child-rights-convention)
 - [Tusla — Children First](https://www.tusla.ie/children-first/)
