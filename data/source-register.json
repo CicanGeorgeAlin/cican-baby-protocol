@@ -1,0 +1,279 @@
+{
+  "schema_version": "1.0.0",
+  "project": "CICAN Baby Protocol",
+  "source_count": 18,
+  "records": [
+    {
+      "id": "R-001",
+      "title": "WHO / UNICEF / World Bank Group: Nurturing Care Framework",
+      "organisation": "World Health Organization, UNICEF, World Bank Group and partners",
+      "publication_date": "18 May 2018",
+      "source_type": "International policy and evidence framework",
+      "jurisdiction": "International",
+      "sources": [
+        "https://www.who.int/publications/i/item/9789241514064"
+      ],
+      "directly_supports": "A holistic early-childhood framework linking good health, adequate nutrition, safety and security, responsive caregiving and opportunities for early learning.",
+      "cican_use": "Organise the under-five research framework around these connected domains; avoid treating learning activities as a substitute for health, nutrition, safety or responsive relationships.",
+      "limitations": "This is a framework for policy and coordinated action, not an individual developmental assessment, diagnostic tool, prescribed daily timetable or certification of the CICAN project.",
+      "evidence_label": "Established source framework."
+    },
+    {
+      "id": "R-002",
+      "title": "WHO: Improving early childhood development",
+      "organisation": "World Health Organization",
+      "publication_date": "5 March 2020",
+      "source_type": "WHO guideline",
+      "jurisdiction": "International",
+      "sources": [
+        "https://www.who.int/publications/i/item/97892400020986"
+      ],
+      "directly_supports": "Recommendations relating to responsive care and early-learning activities during the first three years of life; integration of responsive care and early learning with interventions for optimal nutrition; and psychosocial interventions supporting maternal mental health in early-childhood health and development services.",
+      "cican_use": "Treat caregiver-child interaction and responsive care as central. Avoid presenting a list of toys or lessons as a complete development model.",
+      "limitations": "The recommendations are focused on infants and children in the first three years and the services and caregivers addressed by the guideline. They are not a universal school curriculum or a direct recommendation for every later age band.",
+      "evidence_label": "Established guideline recommendations."
+    },
+    {
+      "id": "R-003",
+      "title": "UNICEF: Care for Child Development",
+      "organisation": "UNICEF; approach developed with WHO",
+      "publication_date": "UNICEF describes the approach as originally developed by UNICEF and WHO in the late 1990s and updated in 2012.",
+      "source_type": "Caregiver-support approach and implementation materials",
+      "jurisdiction": "International",
+      "sources": [
+        "https://www.unicef.org/documents/care-child-development"
+      ],
+      "directly_supports": "Coaching parents and caregivers to observe, interpret and respond to children's signals, and to use play and communication to support motor, cognitive-language and social-emotional development.",
+      "cican_use": "Design optional caregiver-child activity examples around noticing the child's cues, following the child's interest, communicating and responding.",
+      "limitations": "This is an approach intended to be integrated into services and delivered with appropriate support; copying selected activities does not make CICAN a Care for Child Development programme or an approved provider.",
+      "evidence_label": "Established programme approach; CICAN adaptation remains a project proposal."
+    },
+    {
+      "id": "R-004",
+      "title": "WHO: Physical activity, sedentary behaviour and sleep under five",
+      "organisation": "World Health Organization",
+      "publication_date": "2 April 2019",
+      "source_type": "Public-health guideline",
+      "jurisdiction": "International",
+      "sources": [
+        "https://www.who.int/publications/i/item/9789241550536"
+      ],
+      "directly_supports": "24-hour recommendations covering physical activity, sedentary behaviour and sleep for children under five. The guidance includes interactive floor-based play for infants and at least 30 minutes of prone tummy time spread across the day for infants not yet mobile, while awake.",
+      "cican_use": "Cite the WHO guideline where the under-five activity guide discusses movement, sedentary time and sleep. Keep the guidance together as a 24-hour picture rather than isolating one number.",
+      "limitations": "It applies to healthy children under five; caregivers of children with disabilities or medical conditions may need additional advice from a health professional. It is not a training prescription for older children.",
+      "evidence_label": "Established public-health guideline."
+    },
+    {
+      "id": "R-005",
+      "title": "WHO: Nurturing care overview",
+      "organisation": "World Health Organization",
+      "publication_date": "",
+      "source_type": "WHO topic overview",
+      "jurisdiction": "International",
+      "sources": [
+        "https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/child-health/nurturing-care"
+      ],
+      "directly_supports": "WHO's description of nurturing care as an integrated approach to health, nutrition, safety and security, responsive caregiving and early learning.",
+      "cican_use": "Accessible overview for readers; use the underlying framework and guidelines for detailed claims.",
+      "limitations": "A topic overview is not a replacement for the full guideline or framework.",
+      "evidence_label": "Official explanatory overview."
+    },
+    {
+      "id": "R-006",
+      "title": "WHO Europe: Integrated early childhood development policy framework",
+      "organisation": "WHO Regional Office for Europe",
+      "publication_date": "2024",
+      "source_type": "Regional policy framework",
+      "jurisdiction": "International",
+      "sources": [
+        "https://iris.who.int/bitstream/handle/10665/376708/WHO-EURO-2024-9614-49386-73866-eng.pdf"
+      ],
+      "directly_supports": "A coordinated approach to early childhood development combining health care, nutrition, early learning and education, caregiver support, safety and protection, and coordination across sectors.",
+      "cican_use": "Support the principle that development is multi-dimensional and that a website or single activity cannot replace the wider family, community and service environment.",
+      "limitations": "Regional policy framework; it is not an Irish statutory standard or a validated CICAN intervention.",
+      "evidence_label": "Official regional framework."
+    },
+    {
+      "id": "R-007",
+      "title": "HSE: Tummy time for babies",
+      "organisation": "Health Service Executive, Ireland",
+      "publication_date": "",
+      "source_type": "Irish public-health information for parents and caregivers",
+      "jurisdiction": "Ireland",
+      "sources": [
+        "https://www2.hse.ie/babies-children/parenting-advice/caring-for-a-new-baby/tummy-time/"
+      ],
+      "directly_supports": "Practical HSE information about tummy time for babies.",
+      "cican_use": "Irish-facing practical reference for supervised awake tummy-time information. Always distinguish awake play from sleep positioning.",
+      "limitations": "Public information page, not an individual medical assessment. Follow current HSE advice and seek healthcare advice for individual concerns.",
+      "evidence_label": "Official Irish health information."
+    },
+    {
+      "id": "R-008",
+      "title": "HSE: Every Move Counts",
+      "organisation": "Health Service Executive, Ireland",
+      "publication_date": "",
+      "source_type": "Irish national public-health guidance",
+      "jurisdiction": "Ireland",
+      "sources": [
+        "https://www.hse.ie/eng/about/who/healthwellbeing/our-priority-programmes/heal/every-move-counts/every-move-counts-national-physical-activity-and-sedentary-guidelines-for-ireland.pdf"
+      ],
+      "directly_supports": "Irish national guidance on physical activity and sedentary behaviour.",
+      "cican_use": "Prefer this national reference when explaining Irish physical-activity guidance; check the relevant age category and wording before publishing numerical recommendations.",
+      "limitations": "Do not use a recommendation for one age category as if it applied to all children. Check the original document and any updated HSE guidance before each major release.",
+      "evidence_label": "Official Irish guideline."
+    },
+    {
+      "id": "R-009",
+      "title": "NCCA: Aistear (2024)",
+      "organisation": "National Council for Curriculum and Assessment (NCCA), Ireland",
+      "publication_date": "",
+      "source_type": "Irish early-childhood curriculum framework",
+      "jurisdiction": "Ireland",
+      "sources": [
+        "https://curriculumonline.ie/early-childhood/aistear-2024/"
+      ],
+      "directly_supports": "A framework for supporting early learning and development from birth until children start primary school; the Department of Education describes its scope as birth to six in settings other than primary and special schools. It can also be used by parents, childminders and early-years educators.",
+      "cican_use": "Treat the 2024 framework as a key Irish context when researching optional early-years learning ideas. Review the framework itself and its Guidance for Good Practice before making any claim of alignment.",
+      "limitations": "Aistear is an Irish early-childhood curriculum framework, not a medical guideline or proof that a particular CICAN activity is effective. CICAN is not an Aistear provider or accredited setting.",
+      "evidence_label": "Official Irish curriculum framework."
+    },
+    {
+      "id": "R-010",
+      "title": "Sport Ireland: Safeguarding in sport",
+      "organisation": "Sport Ireland",
+      "publication_date": "",
+      "source_type": "Irish sport-sector safeguarding guidance",
+      "jurisdiction": "Ireland",
+      "sources": [
+        "https://www.sportireland.ie/ethics/safeguarding-sport",
+        "https://www.sportireland.ie/ethics/safeguarding/safeguarding-faqs"
+      ],
+      "directly_supports": "Guidance and codes of practice intended to help sporting bodies promote child welfare and meet safeguarding responsibilities. Sport Ireland identifies National Children's Officers within National Governing Bodies and describes safeguarding resources and training.",
+      "cican_use": "A starting point for future research on any organised sport or martial-arts activity; consult the relevant National Governing Body and current sport-specific rules.",
+      "limitations": "General sport guidance does not establish that CICAN is a sporting organisation, that a particular martial art is suitable at a particular age, or that a coach is qualified. Applicability and legal duties require a separate assessment.",
+      "evidence_label": "Official Irish sport-sector guidance."
+    },
+    {
+      "id": "R-011",
+      "title": "HSE: Play and toys to help your child develop",
+      "organisation": "Health Service Executive, Ireland",
+      "publication_date": "",
+      "source_type": "Irish public-health information for parents and caregivers",
+      "jurisdiction": "Ireland",
+      "sources": [
+        "https://www2.hse.ie/babies-children/play/play-toys/"
+      ],
+      "directly_supports": "Offering varied, enjoyable play; choosing toys and activities suited to a child's age and developmental stage; adult supervision; checking toys are intact and avoiding choking and strangulation risks; noticing when a child needs a change or a break.",
+      "cican_use": "General safety and design principles for optional play ideas. The HSE examples include blocks, balls, cardboard boxes and arts and crafts.",
+      "limitations": "General parent guidance, not approval of any CICAN activity or a substitute for individual advice.",
+      "evidence_label": "Official Irish health information."
+    },
+    {
+      "id": "R-012",
+      "title": "HSE: Household choking risks",
+      "organisation": "Health Service Executive, Ireland",
+      "publication_date": "",
+      "source_type": "Irish child-safety information",
+      "jurisdiction": "Ireland",
+      "sources": [
+        "https://www2.hse.ie/babies-children/child-safety/choking-strangulation-suffocation/non-food-choking-risks/"
+      ],
+      "directly_supports": "Examples of non-food choking hazards and precautions, including supervision, keeping small items out of reach, age-appropriate toys, battery safety and balloon risks.",
+      "cican_use": "Screen materials and activity setups for small parts and other non-food choking hazards.",
+      "limitations": "This page is safety information, not an activity curriculum or individual risk assessment.",
+      "evidence_label": "Official Irish safety information."
+    },
+    {
+      "id": "R-013",
+      "title": "Coimisiún na Meán: Information for parents",
+      "organisation": "Coimisiún na Meán, Ireland",
+      "publication_date": "",
+      "source_type": "Irish online-safety and media-literacy guidance",
+      "jurisdiction": "Ireland",
+      "sources": [
+        "https://www.cnam.ie/general-public/guides-resources/for-parents/"
+      ],
+      "directly_supports": "Ongoing conversations with children about online experiences, encouraging them to seek help from trusted adults, learning how to block or report harmful content, and thinking critically about online information. It advises that younger children should use AI tools only with adult supervision, if at all.",
+      "cican_use": "Inform optional family discussion prompts about online safety and critical evaluation; avoid encouraging unsupervised use of AI tools by children.",
+      "limitations": "Does not establish age-readiness for a particular platform or tool and is not a substitute for platform-specific safety settings or adult judgement.",
+      "evidence_label": "Official Irish media-regulator guidance."
+    },
+    {
+      "id": "R-014",
+      "title": "AIM: Meaningful inclusion of autistic children",
+      "organisation": "Department of Children, Equality, Disability, Integration and Youth / Access and Inclusion Model (AIM)",
+      "publication_date": "",
+      "source_type": "Irish practice guidance for early learning and care and school-age childcare settings",
+      "jurisdiction": "Ireland",
+      "sources": [
+        "https://aim.gov.ie/app/uploads/2024/10/91746-Department-of-Children-Equality-Autism-Guidelines-Booklet-v5-online-1.pdf"
+      ],
+      "directly_supports": "Creating inclusive settings, identifying and addressing barriers, respecting each child's abilities, identity, needs and right to belong, and supporting meaningful participation.",
+      "cican_use": "Inform optional adaptations and remind readers that inclusion is about participation and removing barriers, not expecting every child to complete an identical activity.",
+      "limitations": "Setting-focused introductory guidance; it is not an individual assessment or a substitute for working with the child, family and relevant professionals.",
+      "evidence_label": "Official Irish inclusion guidance."
+    },
+    {
+      "id": "R-015",
+      "title": "AIM: Diversity, Equality and Inclusion Charter and Guidelines",
+      "organisation": "Government of Ireland / Access and Inclusion Model",
+      "publication_date": "",
+      "source_type": "Irish early-childhood practice guidance",
+      "jurisdiction": "Ireland",
+      "sources": [
+        "https://aim.gov.ie/app/uploads/2021/05/Diversity-Equality-and-Inclusion-Charter-and-Guidelines-for-Early-Childhood-Care-and-Education.pdf"
+      ],
+      "directly_supports": "Meaningful participation, equitable access, inclusive physical environments and practical approaches such as activities that do not require speech and use of visual supports.",
+      "cican_use": "Guide accessible activity design and adaptations; avoid treating a single adaptation as suitable for every child.",
+      "limitations": "Guidance for early-childhood care and education; it does not prescribe individual supports for a particular child.",
+      "evidence_label": "Official Irish practice guidance."
+    },
+    {
+      "id": "R-016",
+      "title": "Tusla / Government of Ireland: Children First",
+      "organisation": "Tusla — Child and Family Agency; Department of Children, Disability and Equality",
+      "publication_date": "",
+      "source_type": "Irish national child-protection guidance and statutory context",
+      "jurisdiction": "Ireland",
+      "sources": [
+        "https://www.tusla.ie/children-first/children-first-guidance-and-legislation/",
+        "https://www.gov.ie/en/department-of-children-disability-and-equality/publications/children-first-national-guidelines-for-the-protection-and-welfare-of-children-2017/"
+      ],
+      "directly_supports": "Recognition and reporting of concerns about abuse or neglect; safeguarding practices for organisations; statutory obligations for specified mandated persons and relevant services under the Children First Act 2015. Tusla notes the 2019 online-safety addendum and 2025 retrospective-disclosure addendum.",
+      "cican_use": "A starting point for any future organised service, event, workshop, or activity involving children. Determine the actual legal status and duties before operating.",
+      "limitations": "A website activity catalogue alone does not establish that CICAN is a relevant service or that every statutory duty applies to it. This record is not legal advice.",
+      "evidence_label": "Official Irish child-protection guidance."
+    },
+    {
+      "id": "R-017",
+      "title": "NCCA: Primary Curriculum Framework and curriculum areas",
+      "organisation": "National Council for Curriculum and Assessment (NCCA), Ireland",
+      "publication_date": "",
+      "source_type": "Irish primary curriculum framework information",
+      "jurisdiction": "Ireland",
+      "sources": [
+        "https://ncca.ie/en/primary/primary-curriculum-framework-and-curriculum-areas/"
+      ],
+      "directly_supports": "The five broad curriculum areas, including STEM Education; STEM connects science, technology, engineering and mathematics, with mathematical relationships and patterns as a foundation and playful experimentation, investigation and engineering design processes as learning approaches.",
+      "cican_use": "Provide context for optional primary-age STEM ideas and avoid presenting isolated crafts as a complete curriculum.",
+      "limitations": "Framework information for Irish primary schools, not a curriculum accreditation for CICAN or evidence that a specific activity achieves a learning outcome.",
+      "evidence_label": "Official Irish curriculum framework information."
+    },
+    {
+      "id": "R-018",
+      "title": "Department of Education: STEM Education Policy",
+      "organisation": "Department of Education and Youth, Ireland",
+      "publication_date": "",
+      "source_type": "Irish education policy",
+      "jurisdiction": "Ireland",
+      "sources": [
+        "https://www.gov.ie/en/department-of-education/policy-information/stem-education-policy/"
+      ],
+      "directly_supports": "The policy view that STEM foundations begin in early childhood and can emerge through play, family environments and hands-on, multisensory and creative experiences; it also emphasises inclusion and evidence to support practice.",
+      "cican_use": "Inform the framing of optional STEM exploration and encourage interdisciplinary, playful and accessible activities.",
+      "limitations": "Policy context does not validate any particular CICAN activity or imply endorsement or partnership.",
+      "evidence_label": "Official Irish education policy."
+    }
+  ]
+}
