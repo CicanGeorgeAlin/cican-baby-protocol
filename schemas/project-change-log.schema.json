@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CICAN Baby Protocol Project Change Log",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project",
+    "policy",
+    "events",
+    "incident_template"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "project": {
+      "const": "CICAN Baby Protocol"
+    },
+    "policy": {
+      "type": "object",
+      "required": [
+        "purpose",
+        "append_only_intent",
+        "release_rule",
+        "incident_privacy",
+        "urgent_safety"
+      ],
+      "properties": {
+        "purpose": {
+          "type": "string"
+        },
+        "append_only_intent": {
+          "type": "string"
+        },
+        "release_rule": {
+          "type": "string"
+        },
+        "incident_privacy": {
+          "type": "string"
+        },
+        "urgent_safety": {
+          "type": "string"
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "event_id",
+          "date",
+          "type",
+          "version",
+          "scope",
+          "summary",
+          "evidence",
+          "change_class",
+          "review_status"
+        ],
+        "properties": {
+          "event_id": {
+            "type": "string",
+            "pattern": "^CICAN-LOG-[0-9]{4}-[0-9]{3}$"
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "type": {
+            "enum": [
+              "release",
+              "quality-correction",
+              "incident",
+              "withdrawal",
+              "review"
+            ]
+          },
+          "version": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^R-[0-9]{3}$"
+            }
+          },
+          "change_class": {
+            "type": "string"
+          },
+          "review_status": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "incident_template": {
+      "type": "object",
+      "required": [
+        "incident_id",
+        "date_recorded",
+        "date_of_event",
+        "category",
+        "public_summary",
+        "immediate_publication_action",
+        "affected_activity_ids",
+        "affected_versions",
+        "evidence_or_internal_reference",
+        "responsible_role",
+        "review_status",
+        "actions_taken",
+        "follow_up_due",
+        "closure_note"
+      ],
+      "properties": {
+        "incident_id": {
+          "type": "string"
+        },
+        "date_recorded": {
+          "type": "string"
+        },
+        "date_of_event": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "public_summary": {
+          "type": "string"
+        },
+        "immediate_publication_action": {
+          "type": "string"
+        },
+        "affected_activity_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^CICAN-ACT-[0-9]{3}$"
+          }
+        },
+        "affected_versions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence_or_internal_reference": {
+          "type": "string"
+        },
+        "responsible_role": {
+          "type": "string"
+        },
+        "review_status": {
+          "type": "string"
+        },
+        "actions_taken": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "follow_up_due": {
+          "type": "string"
+        },
+        "closure_note": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}
