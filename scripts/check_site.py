@@ -34,7 +34,7 @@ class PageParser(HTMLParser):
 required_pages = [
     "index.html", "copyright.html", "privacy.html", "terms.html",
     "safeguarding.html", "disclaimer.html", "evidence-standard.html",
-    "legal-register.html", "activity-guide.html", "activity-register.html", "learning-pathway.html", "project-status.html", "research-library.html", "protocol-spec.html", "404.html",
+    "legal-register.html", "activity-guide.html", "activity-register.html", "learning-pathway.html", "evidence-explorer.html", "project-status.html", "research-library.html", "protocol-spec.html", "404.html",
 ]
 for name in required_pages:
     path = ROOT / name
@@ -69,7 +69,7 @@ else:
     except Exception as exc:
         errors.append(f"Founder photo base64 is invalid: {exc}")
 
-for asset in ("favicon.svg", "robots.txt", "sitemap.xml", ".nojekyll", "schemas/activity-register.schema.json"):
+for asset in ("favicon.svg", "robots.txt", "sitemap.xml", ".nojekyll", "schemas/activity-register.schema.json", "schemas/source-register.schema.json", "data/source-register.json"):
     if not (ROOT / asset).exists():
         errors.append(f"Missing site asset: {asset}")
 
@@ -129,6 +129,33 @@ try:
 except Exception as exc:
     errors.append(f"Activity register JSON invalid: {exc}")
 
+try:
+    source_data = json.loads((ROOT / "data" / "source-register.json").read_text(encoding="utf-8"))
+    source_records = source_data.get("records", [])
+    source_ids = [record.get("id") for record in source_records]
+    if len(source_ids) != len(set(source_ids)):
+        errors.append("Source register contains duplicate IDs")
+    if len(source_records) != 18 or source_data.get("source_count") != 18:
+        errors.append(f"Expected 18 research sources, found {len(source_records)}")
+    source_fields = ("id", "title", "organisation", "source_type", "jurisdiction", "sources", "directly_supports", "cican_use", "limitations", "evidence_label")
+    for record in source_records:
+        for field in source_fields:
+            if not record.get(field):
+                errors.append(f"Source {record.get('id', 'unknown')} missing field {field}")
+        if record.get("jurisdiction") not in ("Ireland", "International"):
+            errors.append(f"Source {record.get('id', 'unknown')} has invalid jurisdiction")
+        if not record.get("sources") or any(not url.startswith("https://") for url in record.get("sources", [])):
+            errors.append(f"Source {record.get('id', 'unknown')} has invalid source URLs")
+    source_schema = json.loads((ROOT / "schemas" / "source-register.schema.json").read_text(encoding="utf-8"))
+    if source_schema.get("$schema") != "https://json-schema.org/draft/2020-12/schema":
+        errors.append("Source schema must declare JSON Schema 2020-12")
+    for record in records:
+        for source_id in record.get("evidence_refs", []):
+            if source_id not in set(source_ids):
+                errors.append(f"Activity {record.get('id', 'unknown')} references missing source record {source_id}")
+except Exception as exc:
+    errors.append(f"Source register validation failed: {exc}")
+
 spec = (ROOT / "PROTOCOL-SPEC.md").read_text(encoding="utf-8")
 for domain in ("Good health", "Adequate nutrition", "Safety and security", "Responsive caregiving", "Opportunities for early learning"):
     if domain not in spec:
@@ -150,6 +177,11 @@ for marker in ('id="search"', 'id="age"', 'id="topic"', 'id="count"', 'not a tes
         errors.append(f"Learning pathway missing required marker: {marker}")
 if not (ROOT / "schemas" / "activity-register.schema.json").is_file():
     errors.append("Missing activity register JSON Schema")
+
+evidence_page = (ROOT / "evidence-explorer.html").read_text(encoding="utf-8")
+for marker in ('id="search"', 'id="jurisdiction"', 'id="type"', 'data/source-register.json', 'CICAN use: ', 'Limitations: '):
+    if marker not in evidence_page:
+        errors.append(f"Evidence Explorer missing required marker: {marker}")
 
 if errors:
     print("CICAN site checks FAILED:")
