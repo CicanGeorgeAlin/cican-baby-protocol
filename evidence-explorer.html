@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090b0f"><meta name="description" content="Explore CICAN Baby Protocol's evidence source register. See what each source supports, how it may be used, and its limitations."><title>Evidence Explorer — CICAN Baby Protocol</title>
+<style>
+:root{color-scheme:dark;--bg:#090b0f;--panel:#11151c;--ink:#f4f6f8;--muted:#aab4c1;--line:#29313d;--accent:#d9ff62}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#253044 0,transparent 38%),var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}.wrap{width:min(980px,calc(100% - 32px));margin:auto}.top{padding:22px 0;border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.14em;font-weight:800}.top a{color:var(--ink);text-decoration:none}.hero{padding:42px 0 24px}.eyebrow{color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}h1{font-size:clamp(34px,6vw,58px);letter-spacing:-.05em;line-height:1.04;margin:12px 0}.lead,.muted{color:var(--muted)}.notice{border-left:3px solid var(--accent);padding:13px 16px;background:#d9ff620d;color:#d4dbe3;margin:20px 0}.filters{display:grid;grid-template-columns:1fr 190px 230px;gap:10px;margin:22px 0}.filters input,.filters select{min-width:0;background:#11151c;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:13px;font:inherit}.count{color:var(--muted);font-size:13px;margin:8px 0 14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0}.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.card h2{font-size:21px;line-height:1.2;margin:13px 0 8px}.card p{color:#c3ccd6;margin:8px 0}.card strong{color:var(--ink)}details{border-top:1px solid var(--line);padding:12px 0;margin-top:12px}summary{cursor:pointer;font-weight:750}.sources{display:flex;flex-wrap:wrap;gap:8px}.sources a{color:var(--accent);font-size:13px;overflow-wrap:anywhere}.back{display:inline-block;margin:26px 0;text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:10px 15px;color:var(--ink)}.error{color:#ffb6a8;padding:18px 0}@media(max-width:720px){.filters{grid-template-columns:1fr}}
+</style></head>
+<body><header class="top wrap"><a href="./index.html">CICAN. BABY PROTOCOL</a></header>
+<main class="wrap"><div class="hero"><div class="eyebrow">Research / evidence register</div><h1>Evidence Explorer.</h1><p class="lead">Search the project's documented sources and inspect what each source actually supports, how CICAN uses it, and where its limitations begin.</p><div class="notice"><strong>Read carefully:</strong> A source appearing here does not mean it endorses CICAN or validates a CICAN activity. The source summaries preserve the project's research register; follow the original source for full context and current wording.</div></div>
+<div class="filters"><input id="search" type="search" placeholder="Search title, organisation or subject…" aria-label="Search sources"><select id="jurisdiction" aria-label="Filter by jurisdiction"><option value="">All jurisdictions</option><option value="Ireland">Ireland</option><option value="International">International</option></select><select id="type" aria-label="Filter by source type"><option value="">All source types</option></select></div><p class="count" id="count" aria-live="polite">Loading source register…</p><section id="results" aria-label="Research sources"></section><p id="empty" hidden>No sources match these filters.</p><p id="error" class="error" hidden>The source register could not be loaded. Please try again later or open the source register file directly.</p><a class="back" href="./index.html#sources">← Back to project website</a></main>
+<footer class="wrap" style="border-top:1px solid var(--line);padding:20px 0;color:var(--muted);font-size:12px">CICAN BABY PROTOCOL · CICAN GEORGE ALIN · 2026</footer>
+<script>
+(()=>{'use strict';
+const search=document.getElementById('search'),jurisdiction=document.getElementById('jurisdiction'),type=document.getElementById('type'),results=document.getElementById('results'),count=document.getElementById('count'),empty=document.getElementById('empty'),error=document.getElementById('error');
+let records=[];
+function el(tag,cls,text){const node=document.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=text;return node;}
+function render(){
+ const term=search.value.trim().toLowerCase();
+ const found=records.filter(r=>(!term||[r.id,r.title,r.organisation,r.source_type,r.directly_supports,r.cican_use,r.limitations].join(' ').toLowerCase().includes(term))&&(!jurisdiction.value||r.jurisdiction===jurisdiction.value)&&(!type.value||r.source_type===type.value));
+ results.replaceChildren();
+ for(const r of found){
+  const card=el('article','card');const meta=el('div','meta');meta.append(el('span','',r.id),el('span','',r.jurisdiction+' · '+r.source_type));card.append(meta,el('h2','',r.title),el('p','muted',r.organisation));
+  if(r.publication_date)card.append(el('p','', 'Publication: '+r.publication_date));
+  card.append(el('p','',r.directly_supports));
+  const details=el('details');details.append(el('summary','',"CICAN use and source limitations"),el('p','', 'CICAN use: '+r.cican_use),el('p','', 'Limitations: '+r.limitations),el('p','muted','Evidence label: '+r.evidence_label));card.append(details);
+  const links=el('div','sources');for(let i=0;i<r.sources.length;i++){const a=el('a','',r.sources.length>1?'Open source '+(i+1):'Open original source');a.href=r.sources[i];a.target='_blank';a.rel='noopener noreferrer';links.append(a);}card.append(links);results.append(card);
+ }
+ count.textContent=found.length+' of '+records.length+' sources';empty.hidden=found.length!==0;
+}
+fetch('./data/source-register.json').then(response=>{if(!response.ok)throw new Error('HTTP '+response.status);return response.json();}).then(data=>{
+ records=data.records||[];const types=[...new Set(records.map(r=>r.source_type))].sort();for(const t of types){const o=el('option','',t);o.value=t;type.append(o);}render();
+}).catch(()=>{count.textContent='Source register unavailable';error.hidden=false;});
+search.addEventListener('input',render);jurisdiction.addEventListener('change',render);type.addEventListener('change',render);
+})();
+</script></body></html>
