@@ -161,6 +161,62 @@ The age ranges in CICAN's navigation are project organisation, not developmental
 - **Limitations:** Does not establish age-readiness for a particular platform or tool and is not a substitute for platform-specific safety settings or adult judgement.
 - **Evidence label:** Official Irish media-regulator guidance.
 
+
+## Source record R-014 — AIM: Meaningful inclusion of autistic children
+
+- **Organisation:** Department of Children, Equality, Disability, Integration and Youth / Access and Inclusion Model (AIM)
+- **Title:** Introductory Guidelines to Support the Meaningful Inclusion of Autistic Children in Early Learning and Care and School Age Childcare
+- **Source:** https://aim.gov.ie/app/uploads/2024/10/91746-Department-of-Children-Equality-Autism-Guidelines-Booklet-v5-online-1.pdf
+- **Type:** Irish practice guidance for early learning and care and school-age childcare settings
+- **Directly supports:** Creating inclusive settings, identifying and addressing barriers, respecting each child's abilities, identity, needs and right to belong, and supporting meaningful participation.
+- **Use in CICAN:** Inform optional adaptations and remind readers that inclusion is about participation and removing barriers, not expecting every child to complete an identical activity.
+- **Limitations:** Setting-focused introductory guidance; it is not an individual assessment or a substitute for working with the child, family and relevant professionals.
+- **Evidence label:** Official Irish inclusion guidance.
+
+## Source record R-015 — AIM: Diversity, Equality and Inclusion Charter and Guidelines
+
+- **Organisation:** Government of Ireland / Access and Inclusion Model
+- **Title:** Diversity, Equality and Inclusion Charter and Guidelines for Early Childhood Care and Education
+- **Source:** https://aim.gov.ie/app/uploads/2021/05/Diversity-Equality-and-Inclusion-Charter-and-Guidelines-for-Early-Childhood-Care-and-Education.pdf
+- **Type:** Irish early-childhood practice guidance
+- **Directly supports:** Meaningful participation, equitable access, inclusive physical environments and practical approaches such as activities that do not require speech and use of visual supports.
+- **Use in CICAN:** Guide accessible activity design and adaptations; avoid treating a single adaptation as suitable for every child.
+- **Limitations:** Guidance for early-childhood care and education; it does not prescribe individual supports for a particular child.
+- **Evidence label:** Official Irish practice guidance.
+
+## Source record R-016 — Tusla / Government of Ireland: Children First
+
+- **Organisation:** Tusla — Child and Family Agency; Department of Children, Disability and Equality
+- **Title:** Children First: National Guidance for the Protection and Welfare of Children (2017), with subsequent addenda
+- **Sources:** https://www.tusla.ie/children-first/children-first-guidance-and-legislation/ and https://www.gov.ie/en/department-of-children-disability-and-equality/publications/children-first-national-guidelines-for-the-protection-and-welfare-of-children-2017/
+- **Type:** Irish national child-protection guidance and statutory context
+- **Directly supports:** Recognition and reporting of concerns about abuse or neglect; safeguarding practices for organisations; statutory obligations for specified mandated persons and relevant services under the Children First Act 2015. Tusla notes the 2019 online-safety addendum and 2025 retrospective-disclosure addendum.
+- **Use in CICAN:** A starting point for any future organised service, event, workshop, or activity involving children. Determine the actual legal status and duties before operating.
+- **Limitations:** A website activity catalogue alone does not establish that CICAN is a relevant service or that every statutory duty applies to it. This record is not legal advice.
+- **Evidence label:** Official Irish child-protection guidance.
+
+## Source record R-017 — NCCA: Primary Curriculum Framework and curriculum areas
+
+- **Organisation:** National Council for Curriculum and Assessment (NCCA), Ireland
+- **Title:** Primary Curriculum Framework and Curriculum Areas
+- **Source:** https://ncca.ie/en/primary/primary-curriculum-framework-and-curriculum-areas/
+- **Type:** Irish primary curriculum framework information
+- **Directly supports:** The five broad curriculum areas, including STEM Education; STEM connects science, technology, engineering and mathematics, with mathematical relationships and patterns as a foundation and playful experimentation, investigation and engineering design processes as learning approaches.
+- **Use in CICAN:** Provide context for optional primary-age STEM ideas and avoid presenting isolated crafts as a complete curriculum.
+- **Limitations:** Framework information for Irish primary schools, not a curriculum accreditation for CICAN or evidence that a specific activity achieves a learning outcome.
+- **Evidence label:** Official Irish curriculum framework information.
+
+## Source record R-018 — Department of Education: STEM Education Policy
+
+- **Organisation:** Department of Education and Youth, Ireland
+- **Title:** STEM Education Policy
+- **Source:** https://www.gov.ie/en/department-of-education/policy-information/stem-education-policy/
+- **Type:** Irish education policy
+- **Directly supports:** The policy view that STEM foundations begin in early childhood and can emerge through play, family environments and hands-on, multisensory and creative experiences; it also emphasises inclusion and evidence to support practice.
+- **Use in CICAN:** Inform the framing of optional STEM exploration and encourage interdisciplinary, playful and accessible activities.
+- **Limitations:** Policy context does not validate any particular CICAN activity or imply endorsement or partnership.
+- **Evidence label:** Official Irish education policy.
+
 ## Research gaps
 
 The following areas are not yet sufficiently sourced in this register:
