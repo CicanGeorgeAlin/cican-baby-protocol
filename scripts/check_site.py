@@ -3,6 +3,7 @@
 from html.parser import HTMLParser
 from pathlib import Path
 import base64
+import json
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -33,7 +34,7 @@ class PageParser(HTMLParser):
 required_pages = [
     "index.html", "copyright.html", "privacy.html", "terms.html",
     "safeguarding.html", "disclaimer.html", "evidence-standard.html",
-    "legal-register.html", "activity-guide.html", "project-status.html", "research-library.html", "protocol-spec.html", "404.html",
+    "legal-register.html", "activity-guide.html", "activity-register.html", "project-status.html", "research-library.html", "protocol-spec.html", "404.html",
 ]
 for name in required_pages:
     path = ROOT / name
@@ -81,6 +82,8 @@ try:
         errors.append("Sitemap is missing the legal register")
     if not any(url.endswith("/activity-guide.html") for url in locs):
         errors.append("Sitemap is missing the activity guide")
+    if not any(url.endswith("/activity-register.html") for url in locs):
+        errors.append("Sitemap is missing the activity register")
     if not any(url.endswith("/project-status.html") for url in locs):
         errors.append("Sitemap is missing the project status page")
     if not any(url.endswith("/research-library.html") for url in locs):
@@ -94,6 +97,22 @@ research = (ROOT / "RESEARCH-LIBRARY.md").read_text(encoding="utf-8")
 for record in ("R-001", "R-002", "R-003", "R-004", "R-005", "R-006", "R-007", "R-008", "R-009", "R-010"):
     if record not in research:
         errors.append(f"Research library missing source record {record}")
+try:
+    activity_data = json.loads((ROOT / "data" / "activity-register.json").read_text(encoding="utf-8"))
+    records = activity_data.get("records", [])
+    ids = [record.get("id") for record in records]
+    if len(ids) != len(set(ids)):
+        errors.append("Activity register contains duplicate IDs")
+    if len(records) < 1:
+        errors.append("Activity register contains no records")
+    required_fields = ("id", "title", "age_navigation", "classification", "purpose", "steps", "adult_supervision", "hazards", "controls", "adaptations", "stop_conditions", "evidence_refs", "review_status")
+    for record in records:
+        for field in required_fields:
+            if not record.get(field):
+                errors.append(f"Activity {record.get('id', 'unknown')} missing field {field}")
+except Exception as exc:
+    errors.append(f"Activity register JSON invalid: {exc}")
+
 spec = (ROOT / "PROTOCOL-SPEC.md").read_text(encoding="utf-8")
 for domain in ("Good health", "Adequate nutrition", "Safety and security", "Responsive caregiving", "Opportunities for early learning"):
     if domain not in spec:
