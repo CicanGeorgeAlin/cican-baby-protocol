@@ -104,12 +104,35 @@ The age ranges in CICAN's navigation are project organisation, not developmental
 - **Limitations:** Do not use a recommendation for one age category as if it applied to all children. Check the original document and any updated HSE guidance before each major release.
 - **Evidence label:** Official Irish guideline.
 
+## Source record R-009 — NCCA: Aistear (2024)
+
+- **Organisation:** National Council for Curriculum and Assessment (NCCA), Ireland
+- **Title:** Aistear: The Early Childhood Curriculum Framework (2024)
+- **Source:** https://curriculumonline.ie/early-childhood/aistear-2024/
+- **Framework PDF:** https://www.curriculumonline.ie/getmedia/1e9e4eff-5d44-4950-bfa6-a28f43895d3f/Aistear-FW-ENG.pdf
+- **Type:** Irish early-childhood curriculum framework
+- **Directly supports:** A framework for supporting early learning and development from birth until children start primary school; the Department of Education describes its scope as birth to six in settings other than primary and special schools. It can also be used by parents, childminders and early-years educators.
+- **Use in CICAN:** Treat the 2024 framework as a key Irish context when researching optional early-years learning ideas. Review the framework itself and its Guidance for Good Practice before making any claim of alignment.
+- **Limitations:** Aistear is an Irish early-childhood curriculum framework, not a medical guideline or proof that a particular CICAN activity is effective. CICAN is not an Aistear provider or accredited setting.
+- **Evidence label:** Official Irish curriculum framework.
+
+## Source record R-010 — Sport Ireland: Safeguarding in sport
+
+- **Organisation:** Sport Ireland
+- **Title:** Safeguarding Sport; Safeguarding Guidance for Children and Young People in Sport
+- **Sources:** https://www.sportireland.ie/ethics/safeguarding-sport and https://www.sportireland.ie/ethics/safeguarding/safeguarding-faqs
+- **Type:** Irish sport-sector safeguarding guidance
+- **Directly supports:** Guidance and codes of practice intended to help sporting bodies promote child welfare and meet safeguarding responsibilities. Sport Ireland identifies National Children's Officers within National Governing Bodies and describes safeguarding resources and training.
+- **Use in CICAN:** A starting point for future research on any organised sport or martial-arts activity; consult the relevant National Governing Body and current sport-specific rules.
+- **Limitations:** General sport guidance does not establish that CICAN is a sporting organisation, that a particular martial art is suitable at a particular age, or that a coach is qualified. Applicability and legal duties require a separate assessment.
+- **Evidence label:** Official Irish sport-sector guidance.
+
 ## Research gaps
 
 The following areas are not yet sufficiently sourced in this register:
 
-1. Irish early-years and primary-school curriculum alignment, including Aistear and relevant Department of Education materials.
-2. Evidence and safety standards for martial arts and organised sport by age, including Irish governing-body safeguarding requirements.
+1. Detailed review of the updated Aistear 2024 framework and the NCCA's Aistear–Síolta practice resources; primary and post-primary curriculum research remains separate.
+2. Evidence and safety standards for martial arts by discipline and age, including the relevant Irish National Governing Body's rules and safeguarding requirements.
 3. Developmental and educational evidence for older children and adolescents, separated by domain and not inferred from under-five sources.
 4. Disability inclusion and adaptations, with input from qualified professionals and people with lived experience.
 5. Evidence reviews for mechanical/STEM learning activities and age-appropriate tool safety.
