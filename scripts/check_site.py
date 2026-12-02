@@ -33,7 +33,7 @@ class PageParser(HTMLParser):
 required_pages = [
     "index.html", "copyright.html", "privacy.html", "terms.html",
     "safeguarding.html", "disclaimer.html", "evidence-standard.html",
-    "legal-register.html", "404.html",
+    "legal-register.html", "activity-guide.html", "404.html",
 ]
 for name in required_pages:
     path = ROOT / name
@@ -83,7 +83,7 @@ except Exception as exc:
     errors.append(f"Sitemap XML invalid: {exc}")
 
 index = (ROOT / "index.html").read_text(encoding="utf-8")
-for marker in ('id="beginning"', 'id="stages"', 'id="safety"', 'id="sources"', 'id="legal"', 'Skip to content', '© 2026 CICAN GEORGE ALIN'):
+for marker in ('id="beginning"', 'id="activities"', 'id="stages"', 'id="safety"', 'id="sources"', 'id="legal"', 'Skip to content', '© 2026 CICAN GEORGE ALIN'):
     if marker not in index:
         errors.append(f"Home page missing required marker: {marker}")
 
