@@ -81,6 +81,8 @@ try:
         errors.append("Sitemap is missing the legal register")
     if not any(url.endswith("/activity-guide.html") for url in locs):
         errors.append("Sitemap is missing the activity guide")
+    if not any(url.endswith("/project-status.html") for url in locs):
+        errors.append("Sitemap is missing the project status page")
 except Exception as exc:
     errors.append(f"Sitemap XML invalid: {exc}")
 
