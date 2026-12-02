@@ -107,11 +107,25 @@ try:
         errors.append(f"Expected 16 activity records, found {len(records)}")
     if len(records) < 1:
         errors.append("Activity register contains no records")
-    required_fields = ("id", "title", "age_navigation", "classification", "purpose", "steps", "adult_supervision", "hazards", "controls", "adaptations", "stop_conditions", "evidence_refs", "review_status")
+    required_fields = ("id", "title", "age_navigation", "classification", "purpose", "materials", "steps", "adult_supervision", "hazards", "controls", "adaptations", "stop_conditions", "evidence_refs", "review_status")
+    research_ids = set(re.findall(r"R-\\d{3}", research))
     for record in records:
         for field in required_fields:
             if not record.get(field):
                 errors.append(f"Activity {record.get('id', 'unknown')} missing field {field}")
+        for field in ("materials", "steps", "hazards", "controls", "adaptations", "stop_conditions", "evidence_refs"):
+            if not isinstance(record.get(field), list):
+                errors.append(f"Activity {record.get('id', 'unknown')} field {field} must be an array")
+        for source_id in record.get("evidence_refs", []):
+            if source_id not in research_ids:
+                errors.append(f"Activity {record.get('id', 'unknown')} references unknown source {source_id}")
+    schema_path = ROOT / "schemas" / "activity-register.schema.json"
+    try:
+        schema = json.loads(schema_path.read_text(encoding="utf-8"))
+        if schema.get("$schema") != "https://json-schema.org/draft/2020-12/schema":
+            errors.append("Activity schema must declare JSON Schema 2020-12")
+    except Exception as exc:
+        errors.append(f"Activity JSON Schema invalid: {exc}")
 except Exception as exc:
     errors.append(f"Activity register JSON invalid: {exc}")
 
