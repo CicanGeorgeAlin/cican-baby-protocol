@@ -22,13 +22,11 @@
 
 ## Verified technical checks
 
-Latest verified quality workflow:
-https://github.com/CicanGeorgeAlin/cican-baby-protocol/actions/runs/46935064217
+The latest verification is recorded in GitHub Actions. The automated workflow checks required HTML pages, local links, the founder photo asset, key homepage sections and sitemap entries. It does not replace manual review on mobile devices or independent browser testing.
 
-The workflow passed and reported:
-CICAN site checks passed: 10 pages and site assets verified.
-
-The deployment workflow is tracked separately in GitHub Actions. A successful repository build does not by itself prove that every visitor's device or network can load the public site.
+- [GitHub Actions — latest workflow runs](https://github.com/CicanGeorgeAlin/cican-baby-protocol/actions)
+- [Research library](research-library.html)
+- [Protocol specification 0.1](protocol-spec.html)
 
 ## Outstanding owner/legal review gates
 
@@ -50,7 +48,7 @@ No child-facing service, enrolment, payment or collection of children's personal
 
 ## Next development priorities
 
-1. Build a properly sourced research library with claim-to-source records and review dates.
-2. Expand age-appropriate activity content only where the source basis and safety notes are clear.
-3. Create a versioned protocol specification that separates evidence-based guidance from CICAN project proposals.
+1. Expand the source register with Irish Aistear and primary-school curriculum sources, Sport Ireland safeguarding guidance and age-relevant research for older children.
+2. Build activity records with unique IDs, hazards, adaptations, child choice and exact source links.
+3. Keep the 0.1 specification under change control and do not call it validated.
 4. Arrange external professional review before publishing any claim of validation or programme effectiveness.
