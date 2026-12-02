@@ -30,7 +30,7 @@ This repository is an independent educational research project, not a validated 
 
 ## Structured activity register
 
-- [Activity register](activity-register.html) — 16 draft activities with search and age filters · [Structured JSON data](data/activity-register.json)
+- [Activity register](activity-register.html) — 16 draft activities with search and age filters · [Structured JSON data](data/activity-register.json) · [JSON Schema](schemas/activity-register.schema.json)
 
 ## Research and protocol architecture
 
