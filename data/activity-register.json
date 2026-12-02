@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "project": "CICAN Baby Protocol",
   "status": "Illustrative activity records; not a validated programme",
   "reviewed": "2026-12-02",
@@ -303,6 +303,262 @@
         "R-006"
       ],
       "review_status": "Draft; project proposal; not a validated educational intervention"
+    },
+    {
+      "id": "CICAN-ACT-009",
+      "title": "Ball rolling together",
+      "age_navigation": "1–3 years",
+      "classification": "CICAN project proposal informed by cited public guidance",
+      "purpose": "Roll a soft, age-appropriate ball slowly across a clear floor space and invite the child to roll it back if interested.",
+      "materials": [
+        "Simple age-appropriate materials as described; no specialist equipment required"
+      ],
+      "adult_supervision": "A responsible adult provides supervision appropriate to the child's age, abilities, setting and materials.",
+      "steps": [
+        "Roll a soft, age-appropriate ball slowly across a clear floor space and invite the child to roll it back if interested.",
+        "Follow the child's interest and allow them to stop or change the activity at any time."
+      ],
+      "hazards": [
+        "Use a ball too large to swallow; inspect for damage; keep the play area clear; supervise and avoid hard throws."
+      ],
+      "controls": [
+        "Use a ball too large to swallow; inspect for damage; keep the play area clear; supervise and avoid hard throws."
+      ],
+      "adaptations": [
+        "Offer seated, sensory, communication or low-mobility alternatives according to the child's preferences and access needs."
+      ],
+      "stop_conditions": [
+        "Stop if the child is distressed, tired, uncomfortable, loses interest or the setting becomes unsafe."
+      ],
+      "evidence_refs": [
+        "R-011"
+      ],
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
+    },
+    {
+      "id": "CICAN-ACT-010",
+      "title": "Pretend shop or café",
+      "age_navigation": "2–6 years",
+      "classification": "CICAN project proposal informed by cited public guidance",
+      "purpose": "Offer safe, large pretend-play items and let the child decide the roles and story. Follow their ideas rather than directing a fixed outcome.",
+      "materials": [
+        "Simple age-appropriate materials as described; no specialist equipment required"
+      ],
+      "adult_supervision": "A responsible adult provides supervision appropriate to the child's age, abilities, setting and materials.",
+      "steps": [
+        "Offer safe, large pretend-play items and let the child decide the roles and story. Follow their ideas rather than directing a fixed outcome.",
+        "Follow the child's interest and allow them to stop or change the activity at any time."
+      ],
+      "hazards": [
+        "Avoid real food, small loose props, sharp utensils and cords; check all props are age-appropriate and intact."
+      ],
+      "controls": [
+        "Avoid real food, small loose props, sharp utensils and cords; check all props are age-appropriate and intact."
+      ],
+      "adaptations": [
+        "Offer seated, sensory, communication or low-mobility alternatives according to the child's preferences and access needs."
+      ],
+      "stop_conditions": [
+        "Stop if the child is distressed, tired, uncomfortable, loses interest or the setting becomes unsafe."
+      ],
+      "evidence_refs": [
+        "R-009",
+        "R-011"
+      ],
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
+    },
+    {
+      "id": "CICAN-ACT-011",
+      "title": "Music and rhythm play",
+      "age_navigation": "0–6 years",
+      "classification": "CICAN project proposal informed by cited public guidance",
+      "purpose": "Share gentle singing, clapping or simple rhythm-making, pausing and following the child's interest.",
+      "materials": [
+        "Simple age-appropriate materials as described; no specialist equipment required"
+      ],
+      "adult_supervision": "A responsible adult provides supervision appropriate to the child's age, abilities, setting and materials.",
+      "steps": [
+        "Share gentle singing, clapping or simple rhythm-making, pausing and following the child's interest.",
+        "Follow the child's interest and allow them to stop or change the activity at any time."
+      ],
+      "hazards": [
+        "Keep volume comfortable; avoid sudden loud sounds and small detachable instrument parts; supervise materials."
+      ],
+      "controls": [
+        "Keep volume comfortable; avoid sudden loud sounds and small detachable instrument parts; supervise materials."
+      ],
+      "adaptations": [
+        "Offer seated, sensory, communication or low-mobility alternatives according to the child's preferences and access needs."
+      ],
+      "stop_conditions": [
+        "Stop if the child is distressed, tired, uncomfortable, loses interest or the setting becomes unsafe."
+      ],
+      "evidence_refs": [
+        "R-002",
+        "R-003",
+        "R-011"
+      ],
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
+    },
+    {
+      "id": "CICAN-ACT-012",
+      "title": "Nature noticing",
+      "age_navigation": "3–8 years",
+      "classification": "CICAN project proposal informed by cited public guidance",
+      "purpose": "From a safe path or garden space, invite the child to notice colours, shapes, sounds and seasonal changes without needing to collect anything.",
+      "materials": [
+        "Simple age-appropriate materials as described; no specialist equipment required"
+      ],
+      "adult_supervision": "A responsible adult provides supervision appropriate to the child's age, abilities, setting and materials.",
+      "steps": [
+        "From a safe path or garden space, invite the child to notice colours, shapes, sounds and seasonal changes without needing to collect anything.",
+        "Follow the child's interest and allow them to stop or change the activity at any time."
+      ],
+      "hazards": [
+        "Stay away from roads, water edges, unknown plants, fungi and animal waste; supervise closely and wash hands afterwards."
+      ],
+      "controls": [
+        "Stay away from roads, water edges, unknown plants, fungi and animal waste; supervise closely and wash hands afterwards."
+      ],
+      "adaptations": [
+        "Offer seated, sensory, communication or low-mobility alternatives according to the child's preferences and access needs."
+      ],
+      "stop_conditions": [
+        "Stop if the child is distressed, tired, uncomfortable, loses interest or the setting becomes unsafe."
+      ],
+      "evidence_refs": [
+        "R-009",
+        "R-011"
+      ],
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
+    },
+    {
+      "id": "CICAN-ACT-013",
+      "title": "Water-painting outdoors",
+      "age_navigation": "3–8 years",
+      "classification": "CICAN project proposal informed by cited public guidance",
+      "purpose": "Use a little clean water and a large brush to paint on a safe outdoor surface; let the child make their own patterns.",
+      "materials": [
+        "Simple age-appropriate materials as described; no specialist equipment required"
+      ],
+      "adult_supervision": "A responsible adult provides supervision appropriate to the child's age, abilities, setting and materials.",
+      "steps": [
+        "Use a little clean water and a large brush to paint on a safe outdoor surface; let the child make their own patterns.",
+        "Follow the child's interest and allow them to stop or change the activity at any time."
+      ],
+      "hazards": [
+        "Use only a small amount of water; supervise continuously; keep away from buckets, ponds and drains; empty containers immediately after use."
+      ],
+      "controls": [
+        "Use only a small amount of water; supervise continuously; keep away from buckets, ponds and drains; empty containers immediately after use."
+      ],
+      "adaptations": [
+        "Offer seated, sensory, communication or low-mobility alternatives according to the child's preferences and access needs."
+      ],
+      "stop_conditions": [
+        "Stop if the child is distressed, tired, uncomfortable, loses interest or the setting becomes unsafe."
+      ],
+      "evidence_refs": [
+        "R-009",
+        "R-011"
+      ],
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
+    },
+    {
+      "id": "CICAN-ACT-014",
+      "title": "Everyday sorting with large objects",
+      "age_navigation": "2–5 years",
+      "classification": "CICAN project proposal informed by cited public guidance",
+      "purpose": "Offer a few large, safe household objects and invite the child to group them by a feature they choose, such as colour or shape.",
+      "materials": [
+        "Simple age-appropriate materials as described; no specialist equipment required"
+      ],
+      "adult_supervision": "A responsible adult provides supervision appropriate to the child's age, abilities, setting and materials.",
+      "steps": [
+        "Offer a few large, safe household objects and invite the child to group them by a feature they choose, such as colour or shape.",
+        "Follow the child's interest and allow them to stop or change the activity at any time."
+      ],
+      "hazards": [
+        "Do not use coins, buttons, beads, batteries, magnets, food pieces or other small objects; supervise and check materials."
+      ],
+      "controls": [
+        "Do not use coins, buttons, beads, batteries, magnets, food pieces or other small objects; supervise and check materials."
+      ],
+      "adaptations": [
+        "Offer seated, sensory, communication or low-mobility alternatives according to the child's preferences and access needs."
+      ],
+      "stop_conditions": [
+        "Stop if the child is distressed, tired, uncomfortable, loses interest or the setting becomes unsafe."
+      ],
+      "evidence_refs": [
+        "R-009",
+        "R-011",
+        "R-012"
+      ],
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
+    },
+    {
+      "id": "CICAN-ACT-015",
+      "title": "Family digital-safety conversation",
+      "age_navigation": "10–18 years",
+      "classification": "CICAN project proposal informed by cited public guidance",
+      "purpose": "Talk together about what the young person enjoys online, how they check information, and what they can do if content worries them.",
+      "materials": [
+        "Simple age-appropriate materials as described; no specialist equipment required"
+      ],
+      "adult_supervision": "A responsible adult provides supervision appropriate to the child's age, abilities, setting and materials.",
+      "steps": [
+        "Talk together about what the young person enjoys online, how they check information, and what they can do if content worries them.",
+        "Follow the child's interest and allow them to stop or change the activity at any time."
+      ],
+      "hazards": [
+        "Do not ask them to disclose passwords or private messages; agree a supportive route to a trusted adult; do not use the activity to inspect private accounts."
+      ],
+      "controls": [
+        "Do not ask them to disclose passwords or private messages; agree a supportive route to a trusted adult; do not use the activity to inspect private accounts."
+      ],
+      "adaptations": [
+        "Offer seated, sensory, communication or low-mobility alternatives according to the child's preferences and access needs."
+      ],
+      "stop_conditions": [
+        "Stop if the child is distressed, tired, uncomfortable, loses interest or the setting becomes unsafe."
+      ],
+      "evidence_refs": [
+        "R-013"
+      ],
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
+    },
+    {
+      "id": "CICAN-ACT-016",
+      "title": "Collaborative story-making",
+      "age_navigation": "5–12 years",
+      "classification": "CICAN project proposal informed by cited public guidance",
+      "purpose": "Take turns adding one sentence or drawing to a shared story; the child can pass, change direction or finish whenever they wish.",
+      "materials": [
+        "Simple age-appropriate materials as described; no specialist equipment required"
+      ],
+      "adult_supervision": "A responsible adult provides supervision appropriate to the child's age, abilities, setting and materials.",
+      "steps": [
+        "Take turns adding one sentence or drawing to a shared story; the child can pass, change direction or finish whenever they wish.",
+        "Follow the child's interest and allow them to stop or change the activity at any time."
+      ],
+      "hazards": [
+        "Keep themes age-appropriate and emotionally safe; do not pressure the child to share personal experiences; offer drawing or spoken alternatives."
+      ],
+      "controls": [
+        "Keep themes age-appropriate and emotionally safe; do not pressure the child to share personal experiences; offer drawing or spoken alternatives."
+      ],
+      "adaptations": [
+        "Offer seated, sensory, communication or low-mobility alternatives according to the child's preferences and access needs."
+      ],
+      "stop_conditions": [
+        "Stop if the child is distressed, tired, uncomfortable, loses interest or the setting becomes unsafe."
+      ],
+      "evidence_refs": [
+        "R-003",
+        "R-009"
+      ],
+      "review_status": "Draft; CICAN proposal, not a validated intervention; activity-specific professional review not completed"
     }
   ]
 }
