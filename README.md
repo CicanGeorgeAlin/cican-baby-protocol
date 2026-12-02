@@ -38,6 +38,7 @@ The website publishes dedicated policy pages and keeps the source documents in t
 - [Child welfare and safeguarding framework](safeguarding.html) · [Source Markdown](SAFEGUARDING.md)
 - [Educational disclaimer](disclaimer.html) · [Source Markdown](DISCLAIMER.md)
 - [Evidence and editorial standard](evidence-standard.html) · [Source Markdown](EVIDENCE-STANDARD.md)
+- [Irish and EU legal register](legal-register.html) · [Source Markdown](LEGAL-REGISTER.md)
 
 ## Important pre-launch/legal review items
 
