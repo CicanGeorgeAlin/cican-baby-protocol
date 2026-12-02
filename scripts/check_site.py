@@ -108,7 +108,7 @@ try:
     if len(records) < 1:
         errors.append("Activity register contains no records")
     required_fields = ("id", "title", "age_navigation", "classification", "purpose", "materials", "steps", "adult_supervision", "hazards", "controls", "adaptations", "stop_conditions", "evidence_refs", "review_status")
-    research_ids = set(re.findall(r"R-\\d{3}", research))
+    research_ids = set(re.findall(r"R-\d{3}", research))
     for record in records:
         for field in required_fields:
             if not record.get(field):
